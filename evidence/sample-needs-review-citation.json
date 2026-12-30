@@ -1,0 +1,148 @@
+{
+  "doc_id": "DOC-16",
+  "doc_type": "gst_invoice",
+  "document_language": "en",
+  "outcome": "needs_review",
+  "rejection_reason": null,
+  "engine_summary": [
+    "vlm_or_hosted"
+  ],
+  "page_count": 1,
+  "engine_cost_usd": 0.012,
+  "review_seconds": 172.0,
+  "citation_coverage": 0.8889,
+  "document_confidence": 0.3645,
+  "validation_issues": [
+    "[citation] grand_total: unverified_page_evidence"
+  ],
+  "fields": {
+    "invoice_number": {
+      "value": "INV-2026-1016",
+      "evidence": {
+        "page": 1,
+        "quote": "Invoice Number: INV-2026-1016",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.78,
+      "ocr_confidence": 0.78,
+      "status": "needs_review",
+      "issues": []
+    },
+    "invoice_date": {
+      "value": "2026-11-11",
+      "evidence": {
+        "page": 1,
+        "quote": "Invoice Date: 2026-11-11",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.78,
+      "ocr_confidence": 0.78,
+      "status": "needs_review",
+      "issues": []
+    },
+    "vendor_name": {
+      "value": "Deccan Supplies Pvt Ltd",
+      "evidence": {
+        "page": 1,
+        "quote": "Vendor Name: Deccan Supplies Pvt Ltd",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.78,
+      "ocr_confidence": 0.78,
+      "status": "needs_review",
+      "issues": []
+    },
+    "gstin": {
+      "value": "27AABCS1250A1Z5",
+      "evidence": {
+        "page": 1,
+        "quote": "GSTIN: 27AABCS1250A1Z5",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.78,
+      "ocr_confidence": 0.78,
+      "status": "needs_review",
+      "issues": []
+    },
+    "buyer_name": {
+      "value": "Divya Kapoor",
+      "evidence": {
+        "page": 1,
+        "quote": "Buyer Name: Divya Kapoor",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.78,
+      "ocr_confidence": 0.78,
+      "status": "needs_review",
+      "issues": []
+    },
+    "subtotal": {
+      "value": 9350.0,
+      "evidence": {
+        "page": 1,
+        "quote": "Subtotal: 9350.00",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.78,
+      "ocr_confidence": 0.78,
+      "status": "needs_review",
+      "issues": []
+    },
+    "cgst": {
+      "value": 841.5,
+      "evidence": {
+        "page": 1,
+        "quote": "CGST: 841.50",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.78,
+      "ocr_confidence": 0.78,
+      "status": "needs_review",
+      "issues": []
+    },
+    "sgst": {
+      "value": 841.5,
+      "evidence": {
+        "page": 1,
+        "quote": "SGST: 841.50",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.78,
+      "ocr_confidence": 0.78,
+      "status": "needs_review",
+      "issues": []
+    },
+    "grand_total": {
+      "value": 11033.0,
+      "evidence": {
+        "page": 2,
+        "quote": "Grand Total: 999999.00",
+        "engine": "vlm_or_hosted",
+        "verified": false,
+        "match_score": 0.0
+      },
+      "confidence": 0.3645,
+      "ocr_confidence": 0.81,
+      "status": "needs_review",
+      "issues": [
+        "invalid_page_number:2"
+      ]
+    }
+  }
+}

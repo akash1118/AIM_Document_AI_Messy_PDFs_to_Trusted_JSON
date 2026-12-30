@@ -1,0 +1,11 @@
+{
+  "doc_type": "insurance_claim",
+  "document_language": "en",
+  "claim_id": "CLM-2026-335",
+  "policy_number": "POL-IND-77035",
+  "claimant_name": "Aarav Sharma",
+  "claim_type": "opd_reimbursement",
+  "incident_date": "2026-11-20",
+  "claimed_amount": 18500.0,
+  "approved_amount": 15725.0
+}

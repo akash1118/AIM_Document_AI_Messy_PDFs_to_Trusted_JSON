@@ -1,0 +1,14 @@
+{
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "account_holder": "Vikram Desai",
+  "account_number": "50100123748",
+  "ifsc": "SYNB001004",
+  "statement_start": "2026-11-01",
+  "statement_end": "2026-11-30",
+  "opening_balance": 21102.0,
+  "total_credits": 27024.43,
+  "total_debits": 27760.21,
+  "closing_balance": 20366.22,
+  "transaction_count": 12
+}

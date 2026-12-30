@@ -1,0 +1,13 @@
+# Core CPU-first stack (verified locally on Python 3.13.1; re-check pins the week of recording)
+pymupdf==1.28.2
+pydantic==2.10.4
+jsonschema==4.26.0
+pillow==12.3.0
+
+# Optional engine and fuzzy-matching extras (not required for the offline CPU/saved-output path).
+# Install in a clean venv and pin exact verified versions before recording each cohort:
+# pdfplumber
+# docling
+# rapidocr-onnxruntime
+# pytesseract   # requires Tesseract system binary with eng, hin, ben language packs
+# rapidfuzz

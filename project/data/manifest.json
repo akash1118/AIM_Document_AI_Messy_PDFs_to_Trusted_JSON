@@ -1,0 +1,616 @@
+{
+  "dataset_name": "MixedBatch-50",
+  "synthetic_only": true,
+  "generated_for": "Document AI: Messy PDFs to Trusted JSON",
+  "document_count": 50,
+  "bilingual_count": 10,
+  "total_pages": 60,
+  "failure_modes": {
+    "F1_scanned_image_only": "Rasterized image-only PDF with no embedded text layer",
+    "F2_broken_unicode_cmap": "Corrupted / mojibake character map in embedded PDF text",
+    "F3_multi_column_reading_order": "Two-column layout where naive text reads across columns",
+    "F4_borderless_or_split_table": "Borderless or multi-page bank statement table with page breaks",
+    "F5_rotated_skewed_low_dpi": "Skewed/rotated low-contrast noisy scan",
+    "F6_bilingual_indic_font": "Bilingual Hindi (Devanagari) or Bengali script mixed with English",
+    "F7_merged_header_or_stamp_noise": "Stamp/watermark overlay, merged headers, or conflicting note"
+  },
+  "documents": [
+    {
+      "doc_id": "DOC-01",
+      "doc_type": "bank_statement",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F4_borderless_or_split_table"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-01.pdf",
+      "page_count": 2,
+      "sha256": "0f43a7612d23c348666a476bdb4d1806dc59eb48b5a2c7f58c5b5a64e6bb2e62"
+    },
+    {
+      "doc_id": "DOC-02",
+      "doc_type": "bank_statement",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F4_borderless_or_split_table"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-02.pdf",
+      "page_count": 2,
+      "sha256": "a5be3b83469d98134c23aa89aa83fc480d09674661314a53f6e132e9c0b2de27"
+    },
+    {
+      "doc_id": "DOC-03",
+      "doc_type": "bank_statement",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F4_borderless_or_split_table",
+        "F1_scanned_image_only"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-03.pdf",
+      "page_count": 2,
+      "sha256": "40693e4e7d095c7554f60771bf18a095ba3225c0236f0176faca1484a1795f6c"
+    },
+    {
+      "doc_id": "DOC-04",
+      "doc_type": "bank_statement",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F4_borderless_or_split_table",
+        "F2_broken_unicode_cmap"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-04.pdf",
+      "page_count": 2,
+      "sha256": "873a86830655ff0bbc069d4910a813a74c31456bee0e0a5418f898ae5fcd7493"
+    },
+    {
+      "doc_id": "DOC-05",
+      "doc_type": "bank_statement",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F4_borderless_or_split_table",
+        "F3_multi_column_reading_order"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-05.pdf",
+      "page_count": 2,
+      "sha256": "388514b413ea2dc38b40004893df0320dd330751c2f6499fcda377f8d4c6e617"
+    },
+    {
+      "doc_id": "DOC-06",
+      "doc_type": "bank_statement",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F4_borderless_or_split_table",
+        "F1_scanned_image_only",
+        "F5_rotated_skewed_low_dpi"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-06.pdf",
+      "page_count": 2,
+      "sha256": "8c2c13d167780b49be49cd88671391e31b59b01f161429a163214a22184ff63b"
+    },
+    {
+      "doc_id": "DOC-07",
+      "doc_type": "bank_statement",
+      "document_language": "hi+en",
+      "bilingual": true,
+      "failure_tags": [
+        "F4_borderless_or_split_table",
+        "F6_bilingual_indic_font"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-07.pdf",
+      "page_count": 2,
+      "sha256": "7d23f84e26b3cdf31db75ad88e9d17506702603243a151ebd0bcc4c5c5f13558"
+    },
+    {
+      "doc_id": "DOC-08",
+      "doc_type": "bank_statement",
+      "document_language": "bn+en",
+      "bilingual": true,
+      "failure_tags": [
+        "F4_borderless_or_split_table",
+        "F6_bilingual_indic_font"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-08.pdf",
+      "page_count": 2,
+      "sha256": "3527417b980287d9af479594554b072f0f47e3aba17f7210ad525be3d7ffd8ab"
+    },
+    {
+      "doc_id": "DOC-09",
+      "doc_type": "bank_statement",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F4_borderless_or_split_table",
+        "F7_merged_header_or_stamp_noise"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-09.pdf",
+      "page_count": 2,
+      "sha256": "5b8dca405f7329e621caef2ebb642c560e739a43cbce5a4382edef0f48183657"
+    },
+    {
+      "doc_id": "DOC-10",
+      "doc_type": "bank_statement",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F4_borderless_or_split_table",
+        "F7_merged_header_or_stamp_noise"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-10.pdf",
+      "page_count": 2,
+      "sha256": "ec5cc34d38ae6afd2163ac79dc7bba99bbdb079c7d63b2ff8624511e96086cb3"
+    },
+    {
+      "doc_id": "DOC-11",
+      "doc_type": "gst_invoice",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [],
+      "pdf_relpath": "data/pdfs/DOC-11.pdf",
+      "page_count": 1,
+      "sha256": "4c5bba5daeebbd2ad08de5df189aee7fe20f49f595965f6b59784ac92090be95"
+    },
+    {
+      "doc_id": "DOC-12",
+      "doc_type": "gst_invoice",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [],
+      "pdf_relpath": "data/pdfs/DOC-12.pdf",
+      "page_count": 1,
+      "sha256": "551c5fba8128ba10378ec4393d49d3e0be89536f32933ae40fe6148f36b6d219"
+    },
+    {
+      "doc_id": "DOC-13",
+      "doc_type": "gst_invoice",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F1_scanned_image_only"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-13.pdf",
+      "page_count": 1,
+      "sha256": "7048fc3b923413c3bba3d34b4d78e0e2c44553aacf89152b0c6cd4972b565071"
+    },
+    {
+      "doc_id": "DOC-14",
+      "doc_type": "gst_invoice",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F2_broken_unicode_cmap"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-14.pdf",
+      "page_count": 1,
+      "sha256": "ff5a4c4a2c6749ec8e67cbf40d2acd186aa1babedc90350e37ddb2e4796492ec"
+    },
+    {
+      "doc_id": "DOC-15",
+      "doc_type": "gst_invoice",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F3_multi_column_reading_order"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-15.pdf",
+      "page_count": 1,
+      "sha256": "6e936cc703a396d085f1a20eb86da5de640934965ed929da04c5152763e68551"
+    },
+    {
+      "doc_id": "DOC-16",
+      "doc_type": "gst_invoice",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F1_scanned_image_only",
+        "F5_rotated_skewed_low_dpi"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-16.pdf",
+      "page_count": 1,
+      "sha256": "a87e3301ff59fa067094fad9c17fbb71c9bb8e8f771c82b8b3983b3edf1c9b23"
+    },
+    {
+      "doc_id": "DOC-17",
+      "doc_type": "gst_invoice",
+      "document_language": "hi+en",
+      "bilingual": true,
+      "failure_tags": [
+        "F6_bilingual_indic_font"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-17.pdf",
+      "page_count": 1,
+      "sha256": "ad58724907e04e7a378a8afec29a6cd5b12f3a0abe524d984a143a6091620048"
+    },
+    {
+      "doc_id": "DOC-18",
+      "doc_type": "gst_invoice",
+      "document_language": "bn+en",
+      "bilingual": true,
+      "failure_tags": [
+        "F6_bilingual_indic_font"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-18.pdf",
+      "page_count": 1,
+      "sha256": "e6c2f2102686834a73fdbf1e53b3d2b7e61298c1f1cfb10d034590de073c7f34"
+    },
+    {
+      "doc_id": "DOC-19",
+      "doc_type": "gst_invoice",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F7_merged_header_or_stamp_noise"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-19.pdf",
+      "page_count": 1,
+      "sha256": "2ed1a007b4a68735c61fb22edefa65e701556b832866031f036abd9e53cf9175"
+    },
+    {
+      "doc_id": "DOC-20",
+      "doc_type": "gst_invoice",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F7_merged_header_or_stamp_noise"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-20.pdf",
+      "page_count": 1,
+      "sha256": "2e77544e126830e695248c12cb7d81c32e2f60df964271b466b120d93355cf25"
+    },
+    {
+      "doc_id": "DOC-21",
+      "doc_type": "salary_slip",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [],
+      "pdf_relpath": "data/pdfs/DOC-21.pdf",
+      "page_count": 1,
+      "sha256": "8c36942fc771e47c680ff27029975065d4b33e83b7c19166db4d2883cc96f34c"
+    },
+    {
+      "doc_id": "DOC-22",
+      "doc_type": "salary_slip",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [],
+      "pdf_relpath": "data/pdfs/DOC-22.pdf",
+      "page_count": 1,
+      "sha256": "9ad77d51fedc78360e4c1c532878961daa65bd22d1ae797df1419546dcc5f3a1"
+    },
+    {
+      "doc_id": "DOC-23",
+      "doc_type": "salary_slip",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F1_scanned_image_only"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-23.pdf",
+      "page_count": 1,
+      "sha256": "45ba80b34f0095ba467a68672845968748f5bac6826e8c85f787afdf5bf94667"
+    },
+    {
+      "doc_id": "DOC-24",
+      "doc_type": "salary_slip",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F2_broken_unicode_cmap"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-24.pdf",
+      "page_count": 1,
+      "sha256": "468419b97e84c787b414607553191d5394301f52d6da967a289b1552871c9a8d"
+    },
+    {
+      "doc_id": "DOC-25",
+      "doc_type": "salary_slip",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F3_multi_column_reading_order"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-25.pdf",
+      "page_count": 1,
+      "sha256": "f514e77b58a7b7a2437b33f1964de7d6e40b33d70df63f337e9d885e64fe1d4b"
+    },
+    {
+      "doc_id": "DOC-26",
+      "doc_type": "salary_slip",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F1_scanned_image_only",
+        "F5_rotated_skewed_low_dpi"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-26.pdf",
+      "page_count": 1,
+      "sha256": "04afc491a3534c5d50ed0a4226879c0b8c7f6f969e00689c82be43e511c3dd79"
+    },
+    {
+      "doc_id": "DOC-27",
+      "doc_type": "salary_slip",
+      "document_language": "hi+en",
+      "bilingual": true,
+      "failure_tags": [
+        "F6_bilingual_indic_font"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-27.pdf",
+      "page_count": 1,
+      "sha256": "adfe0c8b4f80a893d5fee789280594756abca4171492365ba6d020f4a8a574cb"
+    },
+    {
+      "doc_id": "DOC-28",
+      "doc_type": "salary_slip",
+      "document_language": "bn+en",
+      "bilingual": true,
+      "failure_tags": [
+        "F6_bilingual_indic_font"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-28.pdf",
+      "page_count": 1,
+      "sha256": "da9d9ef69a087788a70a5ccb8972d7e482e114e9d07e94e96c2f9fd2ce11b3f7"
+    },
+    {
+      "doc_id": "DOC-29",
+      "doc_type": "salary_slip",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F7_merged_header_or_stamp_noise"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-29.pdf",
+      "page_count": 1,
+      "sha256": "4f7498a07744f6fab00432639d1cb4b35c940407f9e450647421f6e0d1cf1f54"
+    },
+    {
+      "doc_id": "DOC-30",
+      "doc_type": "salary_slip",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F7_merged_header_or_stamp_noise"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-30.pdf",
+      "page_count": 1,
+      "sha256": "1929d5bb008ba19b6585a2aca619101e9e516ed422f1c6a56a45d63cc3f94cee"
+    },
+    {
+      "doc_id": "DOC-31",
+      "doc_type": "insurance_claim",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [],
+      "pdf_relpath": "data/pdfs/DOC-31.pdf",
+      "page_count": 1,
+      "sha256": "fec3b7e6a56c80ce3d20af7ffafc2fc8225a18b6f8af6425d729726b4592986d"
+    },
+    {
+      "doc_id": "DOC-32",
+      "doc_type": "insurance_claim",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [],
+      "pdf_relpath": "data/pdfs/DOC-32.pdf",
+      "page_count": 1,
+      "sha256": "51cb7924edb53879e74e13fe6ff5aeff9f46e3dc9e9e292151425b8f27eedc23"
+    },
+    {
+      "doc_id": "DOC-33",
+      "doc_type": "insurance_claim",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F1_scanned_image_only"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-33.pdf",
+      "page_count": 1,
+      "sha256": "a64cd6ce13b421f6f746e7b171c526d0c13f1c1d7dae7a6326921e6ade55559d"
+    },
+    {
+      "doc_id": "DOC-34",
+      "doc_type": "insurance_claim",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F2_broken_unicode_cmap"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-34.pdf",
+      "page_count": 1,
+      "sha256": "4612de9bba9da03737800eb88f2716de5e903198607dbd98bf8cbe18deacaa3b"
+    },
+    {
+      "doc_id": "DOC-35",
+      "doc_type": "insurance_claim",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F3_multi_column_reading_order"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-35.pdf",
+      "page_count": 1,
+      "sha256": "c7fc2c0c9a62d5c0f55da6a9dd335cca99b8da61752bd01647f060b4e5743bef"
+    },
+    {
+      "doc_id": "DOC-36",
+      "doc_type": "insurance_claim",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F1_scanned_image_only",
+        "F5_rotated_skewed_low_dpi"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-36.pdf",
+      "page_count": 1,
+      "sha256": "1fdd8a87cd993aa45f98f00ed352263cfb1691dacd3944a1bd99363da93f02a4"
+    },
+    {
+      "doc_id": "DOC-37",
+      "doc_type": "insurance_claim",
+      "document_language": "hi+en",
+      "bilingual": true,
+      "failure_tags": [
+        "F6_bilingual_indic_font"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-37.pdf",
+      "page_count": 1,
+      "sha256": "e76fc5eaac61a048949275e7f42d61ee5b88ad378397ca76d8ac042a18932625"
+    },
+    {
+      "doc_id": "DOC-38",
+      "doc_type": "insurance_claim",
+      "document_language": "bn+en",
+      "bilingual": true,
+      "failure_tags": [
+        "F6_bilingual_indic_font"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-38.pdf",
+      "page_count": 1,
+      "sha256": "bb0824cd3dbb9e7e9ed205f9635487272d8153e05be72052d9714840cfd1f36a"
+    },
+    {
+      "doc_id": "DOC-39",
+      "doc_type": "insurance_claim",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F7_merged_header_or_stamp_noise"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-39.pdf",
+      "page_count": 1,
+      "sha256": "66fd8e7e173a8879e62624f942b747476ec6ed8605724d14c19b4186c1b3154b"
+    },
+    {
+      "doc_id": "DOC-40",
+      "doc_type": "insurance_claim",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F7_merged_header_or_stamp_noise"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-40.pdf",
+      "page_count": 1,
+      "sha256": "90c57ca03a310fe898e1c50df825777d5a270c24bded2663d1814a43662745ca"
+    },
+    {
+      "doc_id": "DOC-41",
+      "doc_type": "account_opening",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [],
+      "pdf_relpath": "data/pdfs/DOC-41.pdf",
+      "page_count": 1,
+      "sha256": "e123b5824014401d870611d6e620625884bddbec3a36e3a2845656faeab378cc"
+    },
+    {
+      "doc_id": "DOC-42",
+      "doc_type": "account_opening",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [],
+      "pdf_relpath": "data/pdfs/DOC-42.pdf",
+      "page_count": 1,
+      "sha256": "11ca46a46d6a3bca43cfd539e9d4d76e7c250429b57dc81de9a61182c673e6e0"
+    },
+    {
+      "doc_id": "DOC-43",
+      "doc_type": "account_opening",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F1_scanned_image_only"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-43.pdf",
+      "page_count": 1,
+      "sha256": "901df5ab150c1a6fc33ad293fe7d8e68629fa9efc8d9906e17a01af95b0c887f"
+    },
+    {
+      "doc_id": "DOC-44",
+      "doc_type": "account_opening",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F2_broken_unicode_cmap"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-44.pdf",
+      "page_count": 1,
+      "sha256": "ab13f6228f38475f6a2698775b8e6be32ac3eb3a376a8bae5d3fdb4120ae11a6"
+    },
+    {
+      "doc_id": "DOC-45",
+      "doc_type": "account_opening",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F3_multi_column_reading_order"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-45.pdf",
+      "page_count": 1,
+      "sha256": "b130e4360eb2170528b31ccbbfd29ce0956ce58a477a189f3789e3437996ab35"
+    },
+    {
+      "doc_id": "DOC-46",
+      "doc_type": "account_opening",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F1_scanned_image_only",
+        "F5_rotated_skewed_low_dpi"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-46.pdf",
+      "page_count": 1,
+      "sha256": "99169fdc3fa0fc7f62f10f00e502711e8b67157b9a79bcff00124b1ddb8d19a5"
+    },
+    {
+      "doc_id": "DOC-47",
+      "doc_type": "account_opening",
+      "document_language": "hi+en",
+      "bilingual": true,
+      "failure_tags": [
+        "F6_bilingual_indic_font"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-47.pdf",
+      "page_count": 1,
+      "sha256": "d3520bee8af932e72886daae10fb1b9591dd78eb4127d93fc3a67efb97456112"
+    },
+    {
+      "doc_id": "DOC-48",
+      "doc_type": "account_opening",
+      "document_language": "bn+en",
+      "bilingual": true,
+      "failure_tags": [
+        "F6_bilingual_indic_font"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-48.pdf",
+      "page_count": 1,
+      "sha256": "9184e88e617e7fc9d88f6145d047183ec0278947227b243b230f8d6462edf195"
+    },
+    {
+      "doc_id": "DOC-49",
+      "doc_type": "account_opening",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F7_merged_header_or_stamp_noise"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-49.pdf",
+      "page_count": 1,
+      "sha256": "0485e5d47ef7ede8996aff50ce3bd8a9f2477e426f7c614e749b3c9628f4d329"
+    },
+    {
+      "doc_id": "DOC-50",
+      "doc_type": "account_opening",
+      "document_language": "en",
+      "bilingual": false,
+      "failure_tags": [
+        "F7_merged_header_or_stamp_noise"
+      ],
+      "pdf_relpath": "data/pdfs/DOC-50.pdf",
+      "page_count": 1,
+      "sha256": "ba66adcaa6cf521d2dea7cc0e1591288c564d9e95828bb3b279ab1f6330a2e47"
+    }
+  ]
+}

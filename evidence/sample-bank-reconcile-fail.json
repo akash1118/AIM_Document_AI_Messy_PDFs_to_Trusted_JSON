@@ -1,0 +1,22 @@
+﻿{
+  "doc_id": "DOC-09",
+  "summary": {
+    "opening_balance": 31854.5,
+    "total_credits": 38133.33,
+    "total_debits": 19037.45,
+    "closing_balance": 51450.38
+  },
+  "reconciliation": {
+    "reconciled": false,
+    "transaction_count": 12,
+    "row_credits": 38133.33,
+    "row_debits": 19037.45,
+    "expected_closing": 50950.38,
+    "printed_closing": 51450.38,
+    "diff": 500.0,
+    "issues": [
+      "summary_mismatch: opening(31854.50)+credits(38133.33)-debits(19037.45)=50950.38 != closing(51450.38)",
+      "row_closing_mismatch: rows=50950.38 != closing=51450.38"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "doc_type": "gst_invoice",
+  "document_language": "bn+en",
+  "invoice_number": "INV-2026-1018",
+  "invoice_date": "2026-11-13",
+  "vendor_name": "Eastern Paper Works",
+  "gstin": "27AABCS1252A1Z5",
+  "buyer_name": "Meera Nair",
+  "subtotal": 10000.0,
+  "cgst": 900.0,
+  "sgst": 900.0,
+  "grand_total": 11900.0
+}

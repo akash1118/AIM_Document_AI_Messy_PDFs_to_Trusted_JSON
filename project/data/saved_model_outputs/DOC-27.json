@@ -1,0 +1,96 @@
+{
+  "doc_id": "DOC-27",
+  "doc_type": "salary_slip",
+  "document_language": "hi+en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "वेतन पर्ची / Salary Slip\nEmployer Name: Northstar FinServe Ltd\nEmployee Name: Arjun Verma\nEmployee ID: EMP-4027\nPAN: ABCDE1227F\nPay Period: 2026-11\n\nBasic Pay: 52500.00\nHRA: 21000.00\nAllowances: 6500.00\nGross Pay: 80000.00\nPF Deduction: 6300.00\nTDS Deduction: 6400.00\nTotal Deductions: 12700.00\nNet Pay: 67300.00\nशुद्ध वेतन / Net Pay: ६७३००.००"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "employer_name": {
+      "value": "Northstar FinServe Ltd",
+      "page": 1,
+      "quote": "Employer Name: Northstar FinServe Ltd",
+      "ocr_confidence": 0.87
+    },
+    "employee_name": {
+      "value": "Arjun Verma",
+      "page": 1,
+      "quote": "Employee Name: Arjun Verma",
+      "ocr_confidence": 0.87
+    },
+    "employee_id": {
+      "value": "EMP-4027",
+      "page": 1,
+      "quote": "Employee ID: EMP-4027",
+      "ocr_confidence": 0.87
+    },
+    "pan": {
+      "value": "ABCDE1227F",
+      "page": 1,
+      "quote": "PAN: ABCDE1227F",
+      "ocr_confidence": 0.87
+    },
+    "pay_period": {
+      "value": "2026-11",
+      "page": 1,
+      "quote": "Pay Period: 2026-11",
+      "ocr_confidence": 0.87
+    },
+    "basic_pay": {
+      "value": 52500.0,
+      "page": 1,
+      "quote": "Basic Pay: 52500.00",
+      "ocr_confidence": 0.87
+    },
+    "hra": {
+      "value": 21000.0,
+      "page": 1,
+      "quote": "HRA: 21000.00",
+      "ocr_confidence": 0.87
+    },
+    "allowances": {
+      "value": 6500.0,
+      "page": 1,
+      "quote": "Allowances: 6500.00",
+      "ocr_confidence": 0.87
+    },
+    "gross_pay": {
+      "value": 80000.0,
+      "page": 1,
+      "quote": "Gross Pay: 80000.00",
+      "ocr_confidence": 0.87
+    },
+    "pf_deduction": {
+      "value": 6300.0,
+      "page": 1,
+      "quote": "PF Deduction: 6300.00",
+      "ocr_confidence": 0.87
+    },
+    "tds_deduction": {
+      "value": 6400.0,
+      "page": 1,
+      "quote": "TDS Deduction: 6400.00",
+      "ocr_confidence": 0.87
+    },
+    "total_deductions": {
+      "value": 12700.0,
+      "page": 1,
+      "quote": "Total Deductions: 12700.00",
+      "ocr_confidence": 0.87
+    },
+    "net_pay": {
+      "value": 67300.0,
+      "page": 1,
+      "quote": "Net Pay: 67300.00",
+      "ocr_confidence": 0.87
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

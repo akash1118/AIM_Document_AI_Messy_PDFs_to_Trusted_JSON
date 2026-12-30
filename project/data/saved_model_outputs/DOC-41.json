@@ -1,0 +1,66 @@
+{
+  "doc_id": "DOC-41",
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC ACCOUNT OPENING FORM\nApplication ID: APP-2026-541\nApplicant Name: Meera Nair\nDate of Birth: 1991-06-15\nPAN: SYNTH1001A\nAccount Type: salary\nBranch IFSC: SYNB002041\nKYC Verified: YES\nConsent Signed: YES"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "application_id": {
+      "value": "APP-2026-541",
+      "page": 1,
+      "quote": "Application ID: APP-2026-541",
+      "ocr_confidence": 0.96
+    },
+    "applicant_name": {
+      "value": "Meera Nair",
+      "page": 1,
+      "quote": "Applicant Name: Meera Nair",
+      "ocr_confidence": 0.96
+    },
+    "dob": {
+      "value": "1991-06-15",
+      "page": 1,
+      "quote": "Date of Birth: 1991-06-15",
+      "ocr_confidence": 0.96
+    },
+    "pan": {
+      "value": "SYNTH1001A",
+      "page": 1,
+      "quote": "PAN: SYNTH1001A",
+      "ocr_confidence": 0.96
+    },
+    "account_type": {
+      "value": "salary",
+      "page": 1,
+      "quote": "Account Type: salary",
+      "ocr_confidence": 0.96
+    },
+    "ifsc": {
+      "value": "SYNB002041",
+      "page": 1,
+      "quote": "Branch IFSC: SYNB002041",
+      "ocr_confidence": 0.96
+    },
+    "kyc_verified": {
+      "value": true,
+      "page": 1,
+      "quote": "KYC Verified: YES",
+      "ocr_confidence": 0.96
+    },
+    "consent_signed": {
+      "value": true,
+      "page": 1,
+      "quote": "Consent Signed: YES",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

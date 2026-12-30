@@ -1,0 +1,167 @@
+{
+  "doc_id": "DOC-04",
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC BANK STATEMENT\nBank Name: Horizon Synthetic Bank\nAccount Holder: Vikram Desai\nAccount Number: 50100123748\nIFSC: SYNB001004\nStatement Start: 2026-11-01\nStatement End: 2026-11-30\nOpening Balance: 21102.00\n\nDATE         DESCRIPTION         DEBIT      CREDIT     BALANCE\n2026-11-02  SALARY-CREDIT-1          0.00    9606.31    30708.31\n2026-11-04  MERCHANT-POS-102      4113.99       0.00    26594.32\n2026-11-06  MERCHANT-POS-103      2807.81       0.00    23786.51\n2026-11-08  MERCHANT-POS-104      3094.95       0.00    20691.56\n2026-11-10  SALARY-CREDIT-5          0.00   10878.51    31570.07\n2026-11-12  MERCHANT-POS-106      1276.12       0.00    30293.95"
+    },
+    {
+      "page": 2,
+      "text": "SYNTHETIC BANK STATEMENT (Continued - Page 2)\nAccount Number: 50100123748\nDATE         DESCRIPTION         DEBIT      CREDIT     BALANCE\n2026-11-14  MERCHANT-POS-107      3588.44       0.00    26705.51\n2026-11-16  MERCHANT-POS-108      3641.73       0.00    23063.78\n2026-11-18  SALARY-CREDIT-9          0.00    6539.61    29603.39\n2026-11-20  MERCHANT-POS-110      2941.86       0.00    26661.53\n2026-11-22  MERCHANT-POS-111      3121.19       0.00    23540.34\n2026-11-24  MERCHANT-POS-112      3174.12       0.00    20366.22\n\nTotal Credits: 27024.43\nTotal Debits: 27760.21\nClosing Balance: 20366.22\nTransaction Count: 12"
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-11-02",
+      "description": "SALARY-CREDIT-1",
+      "debit": 0.0,
+      "credit": 9606.31,
+      "balance": 30708.31
+    },
+    {
+      "date": "2026-11-04",
+      "description": "MERCHANT-POS-102",
+      "debit": 4113.99,
+      "credit": 0.0,
+      "balance": 26594.32
+    },
+    {
+      "date": "2026-11-06",
+      "description": "MERCHANT-POS-103",
+      "debit": 2807.81,
+      "credit": 0.0,
+      "balance": 23786.51
+    },
+    {
+      "date": "2026-11-08",
+      "description": "MERCHANT-POS-104",
+      "debit": 3094.95,
+      "credit": 0.0,
+      "balance": 20691.56
+    },
+    {
+      "date": "2026-11-10",
+      "description": "SALARY-CREDIT-5",
+      "debit": 0.0,
+      "credit": 10878.51,
+      "balance": 31570.07
+    },
+    {
+      "date": "2026-11-12",
+      "description": "MERCHANT-POS-106",
+      "debit": 1276.12,
+      "credit": 0.0,
+      "balance": 30293.95
+    },
+    {
+      "date": "2026-11-14",
+      "description": "MERCHANT-POS-107",
+      "debit": 3588.44,
+      "credit": 0.0,
+      "balance": 26705.51
+    },
+    {
+      "date": "2026-11-16",
+      "description": "MERCHANT-POS-108",
+      "debit": 3641.73,
+      "credit": 0.0,
+      "balance": 23063.78
+    },
+    {
+      "date": "2026-11-18",
+      "description": "SALARY-CREDIT-9",
+      "debit": 0.0,
+      "credit": 6539.61,
+      "balance": 29603.39
+    },
+    {
+      "date": "2026-11-20",
+      "description": "MERCHANT-POS-110",
+      "debit": 2941.86,
+      "credit": 0.0,
+      "balance": 26661.53
+    },
+    {
+      "date": "2026-11-22",
+      "description": "MERCHANT-POS-111",
+      "debit": 3121.19,
+      "credit": 0.0,
+      "balance": 23540.34
+    },
+    {
+      "date": "2026-11-24",
+      "description": "MERCHANT-POS-112",
+      "debit": 3174.12,
+      "credit": 0.0,
+      "balance": 20366.22
+    }
+  ],
+  "fields": {
+    "account_holder": {
+      "value": "Vikram Desai",
+      "page": 1,
+      "quote": "Account Holder: Vikram Desai",
+      "ocr_confidence": 0.84
+    },
+    "account_number": {
+      "value": "50100123748",
+      "page": 2,
+      "quote": "Account Number: 50100123748",
+      "ocr_confidence": 0.84
+    },
+    "ifsc": {
+      "value": "SYNB001004",
+      "page": 1,
+      "quote": "IFSC: SYNB001004",
+      "ocr_confidence": 0.84
+    },
+    "statement_start": {
+      "value": "2026-11-01",
+      "page": 1,
+      "quote": "Statement Start: 2026-11-01",
+      "ocr_confidence": 0.84
+    },
+    "statement_end": {
+      "value": "2026-11-30",
+      "page": 1,
+      "quote": "Statement End: 2026-11-30",
+      "ocr_confidence": 0.84
+    },
+    "opening_balance": {
+      "value": 21102.0,
+      "page": 1,
+      "quote": "Opening Balance: 21102.00",
+      "ocr_confidence": 0.84
+    },
+    "total_credits": {
+      "value": 27024.43,
+      "page": 2,
+      "quote": "Total Credits: 27024.43",
+      "ocr_confidence": 0.84
+    },
+    "total_debits": {
+      "value": 27760.21,
+      "page": 2,
+      "quote": "Total Debits: 27760.21",
+      "ocr_confidence": 0.84
+    },
+    "closing_balance": {
+      "value": 20366.22,
+      "page": 2,
+      "quote": "Closing Balance: 20366.22",
+      "ocr_confidence": 0.84
+    },
+    "transaction_count": {
+      "value": 12,
+      "page": 2,
+      "quote": "Transaction Count: 12",
+      "ocr_confidence": 0.84
+    }
+  },
+  "estimated_api_cost_usd": 0.024,
+  "reject_hint": null
+}

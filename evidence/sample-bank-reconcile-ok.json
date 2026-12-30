@@ -1,0 +1,19 @@
+﻿{
+  "doc_id": "DOC-01",
+  "summary": {
+    "opening_balance": 14650.5,
+    "total_credits": 28804.76,
+    "total_debits": 24835.31,
+    "closing_balance": 18619.95
+  },
+  "reconciliation": {
+    "reconciled": true,
+    "transaction_count": 12,
+    "row_credits": 28804.76,
+    "row_debits": 24835.31,
+    "expected_closing": 18619.95,
+    "printed_closing": 18619.95,
+    "diff": 0.0,
+    "issues": []
+  }
+}

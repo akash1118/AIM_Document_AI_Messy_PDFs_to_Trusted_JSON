@@ -1,0 +1,12 @@
+{
+  "doc_type": "account_opening",
+  "document_language": "hi+en",
+  "application_id": "APP-2026-547",
+  "applicant_name": "Nitin Gupta",
+  "dob": "1997-03-21",
+  "pan": "PQRSX2247K",
+  "account_type": "salary",
+  "ifsc": "SYNB002047",
+  "kyc_verified": true,
+  "consent_signed": true
+}

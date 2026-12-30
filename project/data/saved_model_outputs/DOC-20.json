@@ -1,0 +1,83 @@
+{
+  "doc_id": "DOC-20",
+  "doc_type": "gst_invoice",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC GST TAX INVOICE\nInvoice Number: INV-2026-1020\nInvoice Date: 2026-11-15\nVendor Name: Deccan Supplies Pvt Ltd\nGSTIN: 27AABCS1254A1Z5\nBuyer Name: Priya Banerjee\n\nITEM                 QTY   RATE       AMOUNT\nCloud Hosting Units    2     3500.00     7000.00\nSupport Retainer       1     3400.00     3400.00\n\nSubtotal: 10400.00\nCGST: 936.00\nSGST: 936.00\nGrand Total: 12272.00"
+    }
+  ],
+  "transactions": [
+    {
+      "item": "Cloud Hosting Units",
+      "qty": 2,
+      "rate": 3500.0
+    },
+    {
+      "item": "Support Retainer",
+      "qty": 1,
+      "rate": 3400.0
+    }
+  ],
+  "fields": {
+    "invoice_number": {
+      "value": "INV-2026-1020",
+      "page": 1,
+      "quote": "Invoice Number: INV-2026-1020",
+      "ocr_confidence": 0.96
+    },
+    "invoice_date": {
+      "value": "2026-11-15",
+      "page": 1,
+      "quote": "Invoice Date: 2026-11-15",
+      "ocr_confidence": 0.96
+    },
+    "vendor_name": {
+      "value": "Deccan Supplies Pvt Ltd",
+      "page": 1,
+      "quote": "Vendor Name: Deccan Supplies Pvt Ltd",
+      "ocr_confidence": 0.96
+    },
+    "gstin": {
+      "value": "27AABCS1254A1Z5",
+      "page": 1,
+      "quote": "GSTIN: 27AABCS1254A1Z5",
+      "ocr_confidence": 0.96
+    },
+    "buyer_name": {
+      "value": "Priya Banerjee",
+      "page": 1,
+      "quote": "Buyer Name: Priya Banerjee",
+      "ocr_confidence": 0.96
+    },
+    "subtotal": {
+      "value": 10400.0,
+      "page": 1,
+      "quote": "Subtotal: 10400.00",
+      "ocr_confidence": 0.96
+    },
+    "cgst": {
+      "value": 936.0,
+      "page": 1,
+      "quote": "CGST: 936.00",
+      "ocr_confidence": 0.96
+    },
+    "sgst": {
+      "value": 936.0,
+      "page": 1,
+      "quote": "SGST: 936.00",
+      "ocr_confidence": 0.96
+    },
+    "grand_total": {
+      "value": 12272.0,
+      "page": 1,
+      "quote": "Grand Total: 12272.00",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

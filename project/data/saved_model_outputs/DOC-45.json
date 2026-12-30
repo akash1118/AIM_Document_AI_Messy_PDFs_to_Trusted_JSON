@@ -1,0 +1,66 @@
+{
+  "doc_id": "DOC-45",
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC ACCOUNT OPENING FORM\nApplication ID: APP-2026-545\nApplicant Name: Karan Mehta\nDate of Birth: 1995-01-19\nPAN: PQRSX2245K\nAccount Type: savings\nBranch IFSC: SYNB002045\nKYC Verified: YES\nConsent Signed: YES"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "application_id": {
+      "value": "APP-2026-545",
+      "page": 1,
+      "quote": "Application ID: APP-2026-545",
+      "ocr_confidence": 0.96
+    },
+    "applicant_name": {
+      "value": "Karan Mehta",
+      "page": 1,
+      "quote": "Applicant Name: Karan Mehta",
+      "ocr_confidence": 0.96
+    },
+    "dob": {
+      "value": "1995-01-19",
+      "page": 1,
+      "quote": "Date of Birth: 1995-01-19",
+      "ocr_confidence": 0.96
+    },
+    "pan": {
+      "value": "INVALIDPAN",
+      "page": 1,
+      "quote": "PAN: PQRSX2245K",
+      "ocr_confidence": 0.68
+    },
+    "account_type": {
+      "value": "savings",
+      "page": 1,
+      "quote": "Account Type: savings",
+      "ocr_confidence": 0.96
+    },
+    "ifsc": {
+      "value": "SYNB002045",
+      "page": 1,
+      "quote": "Branch IFSC: SYNB002045",
+      "ocr_confidence": 0.96
+    },
+    "kyc_verified": {
+      "value": true,
+      "page": 1,
+      "quote": "KYC Verified: YES",
+      "ocr_confidence": 0.96
+    },
+    "consent_signed": {
+      "value": true,
+      "page": 1,
+      "quote": "Consent Signed: YES",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

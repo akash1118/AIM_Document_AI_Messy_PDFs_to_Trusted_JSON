@@ -1,0 +1,12 @@
+{
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "application_id": "APP-2026-544",
+  "applicant_name": "Ritika Sen",
+  "dob": "1994-09-18",
+  "pan": "PQRSX2244K",
+  "account_type": "salary",
+  "ifsc": "SYNB002044",
+  "kyc_verified": true,
+  "consent_signed": true
+}

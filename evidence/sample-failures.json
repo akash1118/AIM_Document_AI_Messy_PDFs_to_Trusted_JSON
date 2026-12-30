@@ -1,0 +1,268 @@
+﻿[
+  {
+    "doc_id": "DOC-01",
+    "doc_type": "bank_statement",
+    "expected_tags": [
+      "F4_borderless_or_split_table"
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "naive_chars": 663,
+        "images": 0,
+        "script": "en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F4_borderless_or_split_table"
+        ],
+        "preview": "SYNTHETIC BANK STATEMENT | Bank Name: Horizon Synthetic Bank | Account Holder: Meera Nair | Account Number: 50100123529 | IFSC: SYNB001001 | Statement Start: 20"
+      },
+      {
+        "page": 2,
+        "naive_chars": 621,
+        "images": 0,
+        "script": "en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F4_borderless_or_split_table"
+        ],
+        "preview": "SYNTHETIC BANK STATEMENT (Continued - Page 2) | Account Number: 50100123529 | DATE         DESCRIPTION         DEBIT      CREDIT     BALANCE | 2026-11-14  MERCH"
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-03",
+    "doc_type": "bank_statement",
+    "expected_tags": [
+      "F4_borderless_or_split_table",
+      "F1_scanned_image_only"
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "naive_chars": 0,
+        "images": 1,
+        "script": "en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F1_scanned_image_only",
+          "F5_check_skew_or_low_dpi"
+        ],
+        "preview": ""
+      },
+      {
+        "page": 2,
+        "naive_chars": 0,
+        "images": 1,
+        "script": "en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F1_scanned_image_only",
+          "F5_check_skew_or_low_dpi"
+        ],
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-04",
+    "doc_type": "bank_statement",
+    "expected_tags": [
+      "F4_borderless_or_split_table",
+      "F2_broken_unicode_cmap"
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "naive_chars": 665,
+        "images": 0,
+        "script": "en",
+        "garble_score": 1.0,
+        "detected_modes": [
+          "F2_broken_unicode_cmap"
+        ],
+        "preview": "VBQWKHWLF EDQN VWDWHPHQW | Edqn Qdph: Krulcrq Vbqwkhwlf Edqn | Dffrxqw Kroghu: Ylnudp Ghvdl | Dffrxqw Qxpehu: 05655678293 | LIVF: VBQE556559 | Vwdwhphqw Vwduw: "
+      },
+      {
+        "page": 2,
+        "naive_chars": 621,
+        "images": 0,
+        "script": "en",
+        "garble_score": 1.0,
+        "detected_modes": [
+          "F2_broken_unicode_cmap"
+        ],
+        "preview": "VBQWKHWLF EDQN VWDWHPHQW (Frqwlqxhg - Sdjh 7) | Dffrxqw Qxpehu: 05655678293 | GDWH         GHVFULSWLRQ         GHELW      FUHGLW     EDODQFH | 7571-66-69  PHUFK"
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-05",
+    "doc_type": "bank_statement",
+    "expected_tags": [
+      "F4_borderless_or_split_table",
+      "F3_multi_column_reading_order"
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "naive_chars": 664,
+        "images": 0,
+        "script": "en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F3_multi_column_reading_order"
+        ],
+        "preview": "SYNTHETIC BANK STATEMENT | Bank Name: Horizon Synthetic Bank | Account Holder: Ananya Iyer | Account Number: 50100123821 | IFSC: SYNB001005 | Statement Start: 2"
+      },
+      {
+        "page": 2,
+        "naive_chars": 621,
+        "images": 0,
+        "script": "en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F3_multi_column_reading_order"
+        ],
+        "preview": "SYNTHETIC BANK STATEMENT (Continued - Page 2) | Account Number: 50100123821 | DATE         DESCRIPTION         DEBIT      CREDIT     BALANCE | 2026-11-14  MERCH"
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-06",
+    "doc_type": "bank_statement",
+    "expected_tags": [
+      "F4_borderless_or_split_table",
+      "F1_scanned_image_only",
+      "F5_rotated_skewed_low_dpi"
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "naive_chars": 0,
+        "images": 1,
+        "script": "en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F1_scanned_image_only",
+          "F5_check_skew_or_low_dpi"
+        ],
+        "preview": ""
+      },
+      {
+        "page": 2,
+        "naive_chars": 0,
+        "images": 1,
+        "script": "en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F1_scanned_image_only",
+          "F5_check_skew_or_low_dpi"
+        ],
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-07",
+    "doc_type": "bank_statement",
+    "expected_tags": [
+      "F4_borderless_or_split_table",
+      "F6_bilingual_indic_font"
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "naive_chars": 636,
+        "images": 0,
+        "script": "hi+en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F4_borderless_or_split_table",
+          "F6_bilingual_indic_font"
+        ],
+        "preview": "बɀक वə वरण / Bank Statement | Bank Name: Horizon Synthetic Bank | खाताधारक / Account Holder: Kavita Chatterjee | Localized Sample Total: ४४९२१.६८ | Account Hold"
+      },
+      {
+        "page": 2,
+        "naive_chars": 509,
+        "images": 0,
+        "script": "hi+en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F4_borderless_or_split_table",
+          "F6_bilingual_indic_font"
+        ],
+        "preview": "बɀक वə वरण / Bank Statement (Continued - Page 2) | Account Number: 50100123967 | DATE DESCRIPTION DEBIT CREDIT BALANCE | 2026-11-14 MERCHANT-POS-107 1409.04 0.0"
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-08",
+    "doc_type": "bank_statement",
+    "expected_tags": [
+      "F4_borderless_or_split_table",
+      "F6_bilingual_indic_font"
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "naive_chars": 628,
+        "images": 0,
+        "script": "bn+en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F4_borderless_or_split_table",
+          "F6_bilingual_indic_font"
+        ],
+        "preview": "বɹাংক বিবরণ¼ / Bank Statement | Bank Name: Horizon Synthetic Bank | অɹাকাউŁধার¼ / Account Holder: Arjun Verma | Localized Sample Total: ৫১৮৮৩.০৫ | Account Holde"
+      },
+      {
+        "page": 2,
+        "naive_chars": 511,
+        "images": 0,
+        "script": "bn+en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F4_borderless_or_split_table",
+          "F6_bilingual_indic_font"
+        ],
+        "preview": "বɹাংক বিবরণ¼ / Bank Statement (Continued - Page 2) | Account Number: 50100124040 | DATE DESCRIPTION DEBIT CREDIT BALANCE | 2026-11-14 MERCHANT-POS-107 2980.78 0"
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-09",
+    "doc_type": "bank_statement",
+    "expected_tags": [
+      "F4_borderless_or_split_table",
+      "F7_merged_header_or_stamp_noise"
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "naive_chars": 679,
+        "images": 0,
+        "script": "en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F4_borderless_or_split_table",
+          "F7_merged_header_or_stamp_noise"
+        ],
+        "preview": "DRAFT / STAMPED | SYNTHETIC BANK STATEMENT | Bank Name: Horizon Synthetic Bank | Account Holder: Neha Joshi | Account Number: 50100124113 | IFSC: SYNB001009 | S"
+      },
+      {
+        "page": 2,
+        "naive_chars": 637,
+        "images": 0,
+        "script": "en",
+        "garble_score": 0.0,
+        "detected_modes": [
+          "F4_borderless_or_split_table",
+          "F7_merged_header_or_stamp_noise"
+        ],
+        "preview": "DRAFT / STAMPED | SYNTHETIC BANK STATEMENT (Continued - Page 2) | Account Number: 50100124113 | DATE         DESCRIPTION         DEBIT      CREDIT     BALANCE |"
+      }
+    ]
+  }
+]

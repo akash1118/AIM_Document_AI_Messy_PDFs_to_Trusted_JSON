@@ -1,0 +1,148 @@
+{
+  "doc_id": "DOC-18",
+  "doc_type": "gst_invoice",
+  "document_language": "bn+en",
+  "outcome": "needs_review",
+  "rejection_reason": null,
+  "engine_summary": [
+    "vlm_or_hosted"
+  ],
+  "page_count": 1,
+  "engine_cost_usd": 0.012,
+  "review_seconds": 172.0,
+  "citation_coverage": 1.0,
+  "document_confidence": 0.55,
+  "validation_issues": [
+    "[arithmetic] grand_total: invoice_total_mismatch:expected=11800.00,got=11900.00"
+  ],
+  "fields": {
+    "invoice_number": {
+      "value": "INV-2026-1018",
+      "evidence": {
+        "page": 1,
+        "quote": "Invoice Number: INV-2026-1018",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.8,
+      "ocr_confidence": 0.8,
+      "status": "needs_review",
+      "issues": []
+    },
+    "invoice_date": {
+      "value": "2026-11-13",
+      "evidence": {
+        "page": 1,
+        "quote": "Invoice Date: 2026-11-13",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.8,
+      "ocr_confidence": 0.8,
+      "status": "needs_review",
+      "issues": []
+    },
+    "vendor_name": {
+      "value": "Eastern Paper Works",
+      "evidence": {
+        "page": 1,
+        "quote": "Vendor Name: Eastern Paper Works",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.8,
+      "ocr_confidence": 0.8,
+      "status": "needs_review",
+      "issues": []
+    },
+    "gstin": {
+      "value": "27AABCS1252A1Z5",
+      "evidence": {
+        "page": 1,
+        "quote": "GSTIN: 27AABCS1252A1Z5",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.8,
+      "ocr_confidence": 0.8,
+      "status": "needs_review",
+      "issues": []
+    },
+    "buyer_name": {
+      "value": "Meera Nair",
+      "evidence": {
+        "page": 1,
+        "quote": "Buyer Name: Meera Nair",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.8,
+      "ocr_confidence": 0.8,
+      "status": "needs_review",
+      "issues": []
+    },
+    "subtotal": {
+      "value": 10000.0,
+      "evidence": {
+        "page": 1,
+        "quote": "Subtotal: 10000.00",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.8,
+      "ocr_confidence": 0.8,
+      "status": "needs_review",
+      "issues": []
+    },
+    "cgst": {
+      "value": 900.0,
+      "evidence": {
+        "page": 1,
+        "quote": "CGST: 900.00",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.8,
+      "ocr_confidence": 0.8,
+      "status": "needs_review",
+      "issues": []
+    },
+    "sgst": {
+      "value": 900.0,
+      "evidence": {
+        "page": 1,
+        "quote": "SGST: 900.00",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.8,
+      "ocr_confidence": 0.8,
+      "status": "needs_review",
+      "issues": []
+    },
+    "grand_total": {
+      "value": 11900.0,
+      "evidence": {
+        "page": 1,
+        "quote": "Grand Total: 11900.00",
+        "engine": "vlm_or_hosted",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.55,
+      "ocr_confidence": 0.8,
+      "status": "needs_review",
+      "issues": [
+        "arithmetic:invoice_total_mismatch:expected=11800.00,got=11900.00"
+      ]
+    }
+  }
+}

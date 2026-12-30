@@ -1,0 +1,13 @@
+{
+  "doc_type": "gst_invoice",
+  "document_language": "en",
+  "invoice_number": "INV-2026-1015",
+  "invoice_date": "2026-11-10",
+  "vendor_name": "Apex Office Mart",
+  "gstin": "27AABCS1249A1Z5",
+  "buyer_name": "Rajesh Khanna",
+  "subtotal": 8400.0,
+  "cgst": 756.0,
+  "sgst": 756.0,
+  "grand_total": 9912.0
+}

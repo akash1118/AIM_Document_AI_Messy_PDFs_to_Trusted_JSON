@@ -1,0 +1,60 @@
+{
+  "doc_id": "DOC-36",
+  "doc_type": "insurance_claim",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC INSURANCE CLAIM FORM\nClaim ID: CLM-2026-336\nPolicy Number: POL-IND-77036\nClaimant Name: Meera Nair\nClaim Type: hospitalization\nIncident Date: 2026-11-21\nClaimed Amount: 24700.00\nApproved Amount: 20995.00\nHospital Note: Synthetic diagnostic summary for training use only."
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "claim_id": {
+      "value": "CLM-2026-336",
+      "page": 1,
+      "quote": "Claim ID: CLM-2026-336",
+      "ocr_confidence": 0.78
+    },
+    "policy_number": {
+      "value": "POL-IND-77036",
+      "page": 1,
+      "quote": "Policy Number: POL-IND-77036",
+      "ocr_confidence": 0.78
+    },
+    "claimant_name": {
+      "value": "Meera Nair",
+      "page": 1,
+      "quote": "Claimant Name: Meera Nair",
+      "ocr_confidence": 0.78
+    },
+    "claim_type": {
+      "value": "hospitalization",
+      "page": 1,
+      "quote": "Claim Type: hospitalization",
+      "ocr_confidence": 0.78
+    },
+    "incident_date": {
+      "value": "2026-11-21",
+      "page": 1,
+      "quote": "Incident Date: 2026-11-21",
+      "ocr_confidence": 0.78
+    },
+    "claimed_amount": {
+      "value": 24700.0,
+      "page": 1,
+      "quote": "Claimed Amount: 24700.00",
+      "ocr_confidence": 0.78
+    },
+    "approved_amount": {
+      "value": 20995.0,
+      "page": 1,
+      "quote": "Approved Amount: 20995.00",
+      "ocr_confidence": 0.78
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

@@ -1,0 +1,167 @@
+{
+  "doc_id": "DOC-03",
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC BANK STATEMENT\nBank Name: Horizon Synthetic Bank\nAccount Holder: Priya Banerjee\nAccount Number: 50100123675\nIFSC: SYNB001003\nStatement Start: 2026-11-01\nStatement End: 2026-11-30\nOpening Balance: 18951.50\n\nDATE         DESCRIPTION         DEBIT      CREDIT     BALANCE\n2026-11-02  SALARY-CREDIT-1          0.00   10711.45    29662.95\n2026-11-04  MERCHANT-POS-102      1895.97       0.00    27766.98\n2026-11-06  MERCHANT-POS-103      3199.42       0.00    24567.56\n2026-11-08  MERCHANT-POS-104      2208.20       0.00    22359.36\n2026-11-10  SALARY-CREDIT-5          0.00   10073.71    32433.07\n2026-11-12  MERCHANT-POS-106       693.33       0.00    31739.74"
+    },
+    {
+      "page": 2,
+      "text": "SYNTHETIC BANK STATEMENT (Continued - Page 2)\nAccount Number: 50100123675\nDATE         DESCRIPTION         DEBIT      CREDIT     BALANCE\n2026-11-14  MERCHANT-POS-107      1805.64       0.00    29934.10\n2026-11-16  MERCHANT-POS-108      2311.96       0.00    27622.14\n2026-11-18  SALARY-CREDIT-9          0.00   10044.19    37666.33\n2026-11-20  MERCHANT-POS-110       916.40       0.00    36749.93\n2026-11-22  MERCHANT-POS-111      1662.35       0.00    35087.58\n2026-11-24  MERCHANT-POS-112      1819.08       0.00    33268.50\n\nTotal Credits: 30829.35\nTotal Debits: 16512.35\nClosing Balance: 33268.50\nTransaction Count: 12"
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-11-02",
+      "description": "SALARY-CREDIT-1",
+      "debit": 0.0,
+      "credit": 10711.45,
+      "balance": 29662.95
+    },
+    {
+      "date": "2026-11-04",
+      "description": "MERCHANT-POS-102",
+      "debit": 1895.97,
+      "credit": 0.0,
+      "balance": 27766.98
+    },
+    {
+      "date": "2026-11-06",
+      "description": "MERCHANT-POS-103",
+      "debit": 3199.42,
+      "credit": 0.0,
+      "balance": 24567.56
+    },
+    {
+      "date": "2026-11-08",
+      "description": "MERCHANT-POS-104",
+      "debit": 2208.2,
+      "credit": 0.0,
+      "balance": 22359.36
+    },
+    {
+      "date": "2026-11-10",
+      "description": "SALARY-CREDIT-5",
+      "debit": 0.0,
+      "credit": 10073.71,
+      "balance": 32433.07
+    },
+    {
+      "date": "2026-11-12",
+      "description": "MERCHANT-POS-106",
+      "debit": 693.33,
+      "credit": 0.0,
+      "balance": 31739.74
+    },
+    {
+      "date": "2026-11-14",
+      "description": "MERCHANT-POS-107",
+      "debit": 1805.64,
+      "credit": 0.0,
+      "balance": 29934.1
+    },
+    {
+      "date": "2026-11-16",
+      "description": "MERCHANT-POS-108",
+      "debit": 2311.96,
+      "credit": 0.0,
+      "balance": 27622.14
+    },
+    {
+      "date": "2026-11-18",
+      "description": "SALARY-CREDIT-9",
+      "debit": 0.0,
+      "credit": 10044.19,
+      "balance": 37666.33
+    },
+    {
+      "date": "2026-11-20",
+      "description": "MERCHANT-POS-110",
+      "debit": 916.4,
+      "credit": 0.0,
+      "balance": 36749.93
+    },
+    {
+      "date": "2026-11-22",
+      "description": "MERCHANT-POS-111",
+      "debit": 1662.35,
+      "credit": 0.0,
+      "balance": 35087.58
+    },
+    {
+      "date": "2026-11-24",
+      "description": "MERCHANT-POS-112",
+      "debit": 1819.08,
+      "credit": 0.0,
+      "balance": 33268.5
+    }
+  ],
+  "fields": {
+    "account_holder": {
+      "value": "Priya Banerjee",
+      "page": 1,
+      "quote": "Account Holder: Priya Banerjee",
+      "ocr_confidence": 0.88
+    },
+    "account_number": {
+      "value": "50100123675",
+      "page": 2,
+      "quote": "Account Number: 50100123675",
+      "ocr_confidence": 0.88
+    },
+    "ifsc": {
+      "value": "SYNB001003",
+      "page": 1,
+      "quote": "IFSC: SYNB001003",
+      "ocr_confidence": 0.88
+    },
+    "statement_start": {
+      "value": "2026-11-01",
+      "page": 1,
+      "quote": "Statement Start: 2026-11-01",
+      "ocr_confidence": 0.88
+    },
+    "statement_end": {
+      "value": "2026-11-30",
+      "page": 1,
+      "quote": "Statement End: 2026-11-30",
+      "ocr_confidence": 0.88
+    },
+    "opening_balance": {
+      "value": 18951.5,
+      "page": 1,
+      "quote": "Opening Balance: 18951.50",
+      "ocr_confidence": 0.88
+    },
+    "total_credits": {
+      "value": 30829.35,
+      "page": 2,
+      "quote": "Total Credits: 30829.35",
+      "ocr_confidence": 0.88
+    },
+    "total_debits": {
+      "value": 16512.35,
+      "page": 2,
+      "quote": "Total Debits: 16512.35",
+      "ocr_confidence": 0.88
+    },
+    "closing_balance": {
+      "value": 33268.5,
+      "page": 2,
+      "quote": "Closing Balance: 33268.50",
+      "ocr_confidence": 0.88
+    },
+    "transaction_count": {
+      "value": 12,
+      "page": 2,
+      "quote": "Transaction Count: 12",
+      "ocr_confidence": 0.88
+    }
+  },
+  "estimated_api_cost_usd": 0.024,
+  "reject_hint": null
+}

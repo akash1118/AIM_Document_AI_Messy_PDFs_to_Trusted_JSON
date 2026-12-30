@@ -1,0 +1,96 @@
+{
+  "doc_id": "DOC-30",
+  "doc_type": "salary_slip",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC SALARY SLIP\nEmployer Name: Northstar FinServe Ltd\nEmployee Name: Ritika Sen\nEmployee ID: EMP-4030\nPAN: ABCDE1230F\nPay Period: 2026-11\n\nBasic Pay: 42000.00\nHRA: 16800.00\nAllowances: 6500.00\nGross Pay: 65300.00\nPF Deduction: 5040.00\nTDS Deduction: 5224.00\nTotal Deductions: 10264.00\nNet Pay: 55036.00"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "employer_name": {
+      "value": "Northstar FinServe Ltd",
+      "page": 1,
+      "quote": "Employer Name: Northstar FinServe Ltd",
+      "ocr_confidence": 0.96
+    },
+    "employee_name": {
+      "value": "Ritika Sen",
+      "page": 1,
+      "quote": "Employee Name: Ritika Sen",
+      "ocr_confidence": 0.96
+    },
+    "employee_id": {
+      "value": "EMP-4030",
+      "page": 1,
+      "quote": "Employee ID: EMP-4030",
+      "ocr_confidence": 0.96
+    },
+    "pan": {
+      "value": "ABCDE1230F",
+      "page": 1,
+      "quote": "PAN: ABCDE1230F",
+      "ocr_confidence": 0.96
+    },
+    "pay_period": {
+      "value": "2026-11",
+      "page": 1,
+      "quote": "Pay Period: 2026-11",
+      "ocr_confidence": 0.96
+    },
+    "basic_pay": {
+      "value": 42000.0,
+      "page": 1,
+      "quote": "Basic Pay: 42000.00",
+      "ocr_confidence": 0.96
+    },
+    "hra": {
+      "value": 16800.0,
+      "page": 1,
+      "quote": "HRA: 16800.00",
+      "ocr_confidence": 0.96
+    },
+    "allowances": {
+      "value": 6500.0,
+      "page": 1,
+      "quote": "Allowances: 6500.00",
+      "ocr_confidence": 0.96
+    },
+    "gross_pay": {
+      "value": 65300.0,
+      "page": 1,
+      "quote": "Gross Pay: 65300.00",
+      "ocr_confidence": 0.96
+    },
+    "pf_deduction": {
+      "value": 5040.0,
+      "page": 1,
+      "quote": "PF Deduction: 5040.00",
+      "ocr_confidence": 0.96
+    },
+    "tds_deduction": {
+      "value": 5224.0,
+      "page": 1,
+      "quote": "TDS Deduction: 5224.00",
+      "ocr_confidence": 0.96
+    },
+    "total_deductions": {
+      "value": 10264.0,
+      "page": 1,
+      "quote": "Total Deductions: 10264.00",
+      "ocr_confidence": 0.96
+    },
+    "net_pay": {
+      "value": 55036.0,
+      "page": 1,
+      "quote": "Net Pay: 55036.00",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

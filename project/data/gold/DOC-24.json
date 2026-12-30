@@ -1,0 +1,17 @@
+{
+  "doc_type": "salary_slip",
+  "document_language": "en",
+  "employer_name": "Northstar FinServe Ltd",
+  "employee_name": "Ananya Iyer",
+  "employee_id": "EMP-4024",
+  "pan": "ABCDE1224F",
+  "pay_period": "2026-11",
+  "basic_pay": 42000.0,
+  "hra": 16800.0,
+  "allowances": 6500.0,
+  "gross_pay": 65300.0,
+  "pf_deduction": 5040.0,
+  "tds_deduction": 5224.0,
+  "total_deductions": 10264.0,
+  "net_pay": 55036.0
+}

@@ -1,0 +1,66 @@
+{
+  "doc_id": "DOC-46",
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC ACCOUNT OPENING FORM\nApplication ID: APP-2026-546\nApplicant Name: Sunita Das\nDate of Birth: 1996-02-20\nPAN: PQRSX2246K\nAccount Type: current\nBranch IFSC: SYNB002046\nKYC Verified: YES\nConsent Signed: YES"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "application_id": {
+      "value": "APP-2026-546",
+      "page": 1,
+      "quote": "Application ID: APP-2026-546",
+      "ocr_confidence": 0.78
+    },
+    "applicant_name": {
+      "value": "Sunita Das",
+      "page": 1,
+      "quote": "Applicant Name: Sunita Das",
+      "ocr_confidence": 0.78
+    },
+    "dob": {
+      "value": "1996-02-20",
+      "page": 1,
+      "quote": "Date of Birth: 1996-02-20",
+      "ocr_confidence": 0.78
+    },
+    "pan": {
+      "value": "PQRSX2246K",
+      "page": 1,
+      "quote": "PAN: PQRSX2246K",
+      "ocr_confidence": 0.78
+    },
+    "account_type": {
+      "value": "current",
+      "page": 1,
+      "quote": "Account Type: current",
+      "ocr_confidence": 0.78
+    },
+    "ifsc": {
+      "value": "SYNB002046",
+      "page": 1,
+      "quote": "Branch IFSC: SYNB002046",
+      "ocr_confidence": 0.78
+    },
+    "kyc_verified": {
+      "value": true,
+      "page": 1,
+      "quote": "KYC Verified: YES",
+      "ocr_confidence": 0.78
+    },
+    "consent_signed": {
+      "value": true,
+      "page": 1,
+      "quote": "Consent Signed: YES",
+      "ocr_confidence": 0.78
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": "unreadable_corrupt_scan_requires_rescan"
+}

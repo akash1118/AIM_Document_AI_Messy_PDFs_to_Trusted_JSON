@@ -1,0 +1,162 @@
+{
+  "doc_id": "DOC-01",
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "outcome": "needs_review",
+  "rejection_reason": null,
+  "engine_summary": [
+    "pdfplumber_layout"
+  ],
+  "page_count": 2,
+  "engine_cost_usd": 0.001,
+  "review_seconds": 28.0,
+  "citation_coverage": 1.0,
+  "document_confidence": 0.55,
+  "validation_issues": [
+    "[format] ifsc: invalid_ifsc:SYNB001001"
+  ],
+  "fields": {
+    "account_holder": {
+      "value": "Meera Nair",
+      "evidence": {
+        "page": 1,
+        "quote": "Account Holder: Meera Nair",
+        "engine": "pdfplumber_layout",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.96,
+      "ocr_confidence": 0.96,
+      "status": "accepted",
+      "issues": []
+    },
+    "account_number": {
+      "value": "50100123529",
+      "evidence": {
+        "page": 1,
+        "quote": "Account Number: 50100123529",
+        "engine": "pdfplumber_layout",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.96,
+      "ocr_confidence": 0.96,
+      "status": "accepted",
+      "issues": []
+    },
+    "ifsc": {
+      "value": "SYNB001001",
+      "evidence": {
+        "page": 1,
+        "quote": "IFSC: SYNB001001",
+        "engine": "pdfplumber_layout",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.55,
+      "ocr_confidence": 0.96,
+      "status": "needs_review",
+      "issues": [
+        "format:invalid_ifsc:SYNB001001"
+      ]
+    },
+    "statement_start": {
+      "value": "2026-11-01",
+      "evidence": {
+        "page": 1,
+        "quote": "Statement Start: 2026-11-01",
+        "engine": "pdfplumber_layout",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.96,
+      "ocr_confidence": 0.96,
+      "status": "accepted",
+      "issues": []
+    },
+    "statement_end": {
+      "value": "2026-11-30",
+      "evidence": {
+        "page": 1,
+        "quote": "Statement End: 2026-11-30",
+        "engine": "pdfplumber_layout",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.96,
+      "ocr_confidence": 0.96,
+      "status": "accepted",
+      "issues": []
+    },
+    "opening_balance": {
+      "value": 14650.5,
+      "evidence": {
+        "page": 1,
+        "quote": "Opening Balance: 14650.50",
+        "engine": "pdfplumber_layout",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.96,
+      "ocr_confidence": 0.96,
+      "status": "accepted",
+      "issues": []
+    },
+    "total_credits": {
+      "value": 28804.76,
+      "evidence": {
+        "page": 2,
+        "quote": "Total Credits: 28804.76",
+        "engine": "pdfplumber_layout",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.96,
+      "ocr_confidence": 0.96,
+      "status": "accepted",
+      "issues": []
+    },
+    "total_debits": {
+      "value": 24835.31,
+      "evidence": {
+        "page": 2,
+        "quote": "Total Debits: 24835.31",
+        "engine": "pdfplumber_layout",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.96,
+      "ocr_confidence": 0.96,
+      "status": "accepted",
+      "issues": []
+    },
+    "closing_balance": {
+      "value": 18619.95,
+      "evidence": {
+        "page": 2,
+        "quote": "Closing Balance: 18619.95",
+        "engine": "pdfplumber_layout",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.96,
+      "ocr_confidence": 0.96,
+      "status": "accepted",
+      "issues": []
+    },
+    "transaction_count": {
+      "value": 12,
+      "evidence": {
+        "page": 2,
+        "quote": "Transaction Count: 12",
+        "engine": "pdfplumber_layout",
+        "verified": true,
+        "match_score": 100.0
+      },
+      "confidence": 0.96,
+      "ocr_confidence": 0.96,
+      "status": "accepted",
+      "issues": []
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "doc_id": "DOC-17",
+  "doc_type": "gst_invoice",
+  "document_language": "hi+en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "जीएसटी कर चालान / GST Tax Invoice\nInvoice Number: INV-2026-1017\nInvoice Date: 2026-11-12\nVendor Name: Kaveri Tech Systems\nGSTIN: 27AABCS1251A1Z5\nBuyer Name: Aarav Sharma\n\nITEM                 QTY   RATE       AMOUNT\nCloud Hosting Units    2     3200.00     6400.00\nSupport Retainer       1     2650.00     2650.00\n\nSubtotal: 9050.00\nCGST: 814.50\nSGST: 814.50\nGrand Total: 10679.00\nकुल राशि / Grand Total: १०६७९.००"
+    }
+  ],
+  "transactions": [
+    {
+      "item": "Cloud Hosting Units",
+      "qty": 2,
+      "rate": 3200.0
+    },
+    {
+      "item": "Support Retainer",
+      "qty": 1,
+      "rate": 2650.0
+    }
+  ],
+  "fields": {
+    "invoice_number": {
+      "value": "INV-2026-1017",
+      "page": 1,
+      "quote": "Invoice Number: INV-2026-1017",
+      "ocr_confidence": 0.87
+    },
+    "invoice_date": {
+      "value": "2026-11-12",
+      "page": 1,
+      "quote": "Invoice Date: 2026-11-12",
+      "ocr_confidence": 0.87
+    },
+    "vendor_name": {
+      "value": "Kaveri Tech Systems",
+      "page": 1,
+      "quote": "Vendor Name: Kaveri Tech Systems",
+      "ocr_confidence": 0.87
+    },
+    "gstin": {
+      "value": "27AABCS1251A1Z5",
+      "page": 1,
+      "quote": "GSTIN: 27AABCS1251A1Z5",
+      "ocr_confidence": 0.87
+    },
+    "buyer_name": {
+      "value": "Aarav Sharma",
+      "page": 1,
+      "quote": "Buyer Name: Aarav Sharma",
+      "ocr_confidence": 0.87
+    },
+    "subtotal": {
+      "value": 9050.0,
+      "page": 1,
+      "quote": "Subtotal: 9050.00",
+      "ocr_confidence": 0.87
+    },
+    "cgst": {
+      "value": 814.5,
+      "page": 1,
+      "quote": "CGST: 814.50",
+      "ocr_confidence": 0.87
+    },
+    "sgst": {
+      "value": 814.5,
+      "page": 1,
+      "quote": "SGST: 814.50",
+      "ocr_confidence": 0.87
+    },
+    "grand_total": {
+      "value": 10679.0,
+      "page": 1,
+      "quote": "Grand Total: 10679.00",
+      "ocr_confidence": 0.87
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

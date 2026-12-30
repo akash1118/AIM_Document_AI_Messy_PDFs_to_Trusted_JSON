@@ -1,0 +1,180 @@
+{"ts_utc": "2026-12-30T09:58:23.026+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-01", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.029+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-01", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 7.26, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.083+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-01", "page": 2, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.085+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-01", "page": 2, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 40.84, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.156+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-01", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB001001"}
+{"ts_utc": "2026-12-30T09:58:23.186+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-02", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.187+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-02", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.03, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.189+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-02", "page": 2, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.190+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-02", "page": 2, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 2.82, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.192+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-02", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB001002"}
+{"ts_utc": "2026-12-30T09:58:23.218+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-03", "page": 1, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.219+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-03", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 1.71, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.220+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-03", "page": 2, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.221+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-03", "page": 2, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 1.07, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.223+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-03", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB001003"}
+{"ts_utc": "2026-12-30T09:58:23.251+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-04", "page": 1, "engine": "vlm_or_hosted", "reason": "broken_unicode_cmap_requires_visual_read", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.252+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-04", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 3.04, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.254+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-04", "page": 2, "engine": "vlm_or_hosted", "reason": "broken_unicode_cmap_requires_visual_read", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.254+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-04", "page": 2, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 2.13, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.257+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-04", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB001004"}
+{"ts_utc": "2026-12-30T09:58:23.281+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-05", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.283+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-05", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 4.41, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.285+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-05", "page": 2, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.286+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-05", "page": 2, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.16, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.288+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-05", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB001005"}
+{"ts_utc": "2026-12-30T09:58:23.315+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-06", "page": 1, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.316+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-06", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 1.32, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.317+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-06", "page": 2, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.317+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-06", "page": 2, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 0.99, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.319+00:00", "pid": 25656, "event": "table_reconcile_failed", "doc_id": "DOC-06", "issues": ["summary_mismatch: opening(25403.00)+credits(31263.37)-debits(14150.86)=42515.51 != closing(42525.51)", "row_closing_mismatch: rows=42515.51 != closing=42525.51"]}
+{"ts_utc": "2026-12-30T09:58:23.320+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-06", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB001006"}
+{"ts_utc": "2026-12-30T09:58:23.320+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-06", "layer": "arithmetic", "field": "closing_balance", "reason": "reconciliation_failed:expected=42515.51,got=42525.51"}
+{"ts_utc": "2026-12-30T09:58:23.353+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-07", "page": 1, "engine": "vlm_or_hosted", "reason": "bilingual_hi+en_script", "script": "hi+en"}
+{"ts_utc": "2026-12-30T09:58:23.354+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-07", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 8.21, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.356+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-07", "page": 2, "engine": "vlm_or_hosted", "reason": "bilingual_hi+en_script", "script": "hi+en"}
+{"ts_utc": "2026-12-30T09:58:23.357+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-07", "page": 2, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 1.79, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.361+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-07", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB001007"}
+{"ts_utc": "2026-12-30T09:58:23.388+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-08", "page": 1, "engine": "vlm_or_hosted", "reason": "bilingual_bn+en_script", "script": "bn+en"}
+{"ts_utc": "2026-12-30T09:58:23.389+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-08", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 5.98, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.391+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-08", "page": 2, "engine": "vlm_or_hosted", "reason": "bilingual_bn+en_script", "script": "bn+en"}
+{"ts_utc": "2026-12-30T09:58:23.391+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-08", "page": 2, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 1.92, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.396+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-08", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB001008"}
+{"ts_utc": "2026-12-30T09:58:23.429+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-09", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.431+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-09", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 6.69, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.434+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-09", "page": 2, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.436+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-09", "page": 2, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.54, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.437+00:00", "pid": 25656, "event": "table_reconcile_failed", "doc_id": "DOC-09", "issues": ["summary_mismatch: opening(31854.50)+credits(38133.33)-debits(19037.45)=50950.38 != closing(51450.38)", "row_closing_mismatch: rows=50950.38 != closing=51450.38"]}
+{"ts_utc": "2026-12-30T09:58:23.438+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-09", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB001009"}
+{"ts_utc": "2026-12-30T09:58:23.439+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-09", "layer": "arithmetic", "field": "closing_balance", "reason": "reconciliation_failed:expected=50950.38,got=51450.38"}
+{"ts_utc": "2026-12-30T09:58:23.468+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-10", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.470+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-10", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 4.73, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.472+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-10", "page": 2, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.473+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-10", "page": 2, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.16, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.476+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-10", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB001010"}
+{"ts_utc": "2026-12-30T09:58:23.506+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-11", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.507+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-11", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.19, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.547+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-12", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.549+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-12", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 15.93, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.579+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-13", "page": 1, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.581+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-13", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 2.42, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.610+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-14", "page": 1, "engine": "vlm_or_hosted", "reason": "broken_unicode_cmap_requires_visual_read", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.611+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-14", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 3.43, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.640+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-15", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.641+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-15", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.76, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.669+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-16", "page": 1, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.670+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-16", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 2.15, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.672+00:00", "pid": 25656, "event": "citation_rejected", "doc_id": "DOC-16", "field": "grand_total", "page": 2, "reason": "invalid_page_number"}
+{"ts_utc": "2026-12-30T09:58:23.704+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-17", "page": 1, "engine": "vlm_or_hosted", "reason": "bilingual_hi+en_script", "script": "hi+en"}
+{"ts_utc": "2026-12-30T09:58:23.705+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-17", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 8.33, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.736+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-18", "page": 1, "engine": "vlm_or_hosted", "reason": "bilingual_bn+en_script", "script": "bn+en"}
+{"ts_utc": "2026-12-30T09:58:23.737+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-18", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 6.0, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.740+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-18", "layer": "arithmetic", "field": "grand_total", "reason": "invoice_total_mismatch:expected=11800.00,got=11900.00"}
+{"ts_utc": "2026-12-30T09:58:23.771+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-19", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.772+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-19", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.46, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.804+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-20", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.806+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-20", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.48, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.834+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-21", "page": 1, "engine": "pymupdf_text", "reason": "clean_digital_text_page", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.835+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-21", "page": 1, "engine": "pymupdf_text", "cost_usd": 0.0001, "ms": 3.56, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.861+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-22", "page": 1, "engine": "pymupdf_text", "reason": "clean_digital_text_page", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.862+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-22", "page": 1, "engine": "pymupdf_text", "cost_usd": 0.0001, "ms": 3.41, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.894+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-23", "page": 1, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.895+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-23", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 1.67, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.929+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-24", "page": 1, "engine": "vlm_or_hosted", "reason": "broken_unicode_cmap_requires_visual_read", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.930+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-24", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 3.9, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:23.960+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-25", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.961+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-25", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.39, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:23.997+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-26", "page": 1, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:23.999+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-26", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 3.0, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.040+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-27", "page": 1, "engine": "vlm_or_hosted", "reason": "bilingual_hi+en_script", "script": "hi+en"}
+{"ts_utc": "2026-12-30T09:58:24.041+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-27", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 8.67, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.085+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-28", "page": 1, "engine": "vlm_or_hosted", "reason": "bilingual_bn+en_script", "script": "bn+en"}
+{"ts_utc": "2026-12-30T09:58:24.086+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-28", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 7.64, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.113+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-29", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.114+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-29", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 4.38, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.116+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-29", "layer": "arithmetic", "field": "net_pay", "reason": "net_pay_mismatch:expected=77316.00,got=77066.00"}
+{"ts_utc": "2026-12-30T09:58:24.153+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-30", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.154+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-30", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 5.13, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.182+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-31", "page": 1, "engine": "pymupdf_text", "reason": "clean_digital_text_page", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.183+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-31", "page": 1, "engine": "pymupdf_text", "cost_usd": 0.0001, "ms": 4.1, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.206+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-32", "page": 1, "engine": "pymupdf_text", "reason": "clean_digital_text_page", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.206+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-32", "page": 1, "engine": "pymupdf_text", "cost_usd": 0.0001, "ms": 2.41, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.231+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-33", "page": 1, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.232+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-33", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 2.37, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.259+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-34", "page": 1, "engine": "vlm_or_hosted", "reason": "broken_unicode_cmap_requires_visual_read", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.259+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-34", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 2.78, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.285+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-35", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.286+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-35", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 2.39, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.308+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-36", "page": 1, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.309+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-36", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 1.3, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.341+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-37", "page": 1, "engine": "vlm_or_hosted", "reason": "bilingual_hi+en_script", "script": "hi+en"}
+{"ts_utc": "2026-12-30T09:58:24.342+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-37", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 6.51, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.374+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-38", "page": 1, "engine": "vlm_or_hosted", "reason": "bilingual_bn+en_script", "script": "bn+en"}
+{"ts_utc": "2026-12-30T09:58:24.375+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-38", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 6.34, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.377+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-38", "layer": "arithmetic", "field": "approved_amount", "reason": "approved_exceeds_claimed:38600.00>37100.00"}
+{"ts_utc": "2026-12-30T09:58:24.400+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-39", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.400+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-39", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.85, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.423+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-40", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.424+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-40", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 2.36, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.451+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-41", "page": 1, "engine": "pymupdf_text", "reason": "clean_digital_text_page", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.452+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-41", "page": 1, "engine": "pymupdf_text", "cost_usd": 0.0001, "ms": 2.97, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.453+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-41", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB002041"}
+{"ts_utc": "2026-12-30T09:58:24.479+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-42", "page": 1, "engine": "pymupdf_text", "reason": "clean_digital_text_page", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.480+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-42", "page": 1, "engine": "pymupdf_text", "cost_usd": 0.0001, "ms": 3.9, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.482+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-42", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB002042"}
+{"ts_utc": "2026-12-30T09:58:24.505+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-43", "page": 1, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.506+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-43", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 1.42, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.508+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-43", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB002043"}
+{"ts_utc": "2026-12-30T09:58:24.534+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-44", "page": 1, "engine": "vlm_or_hosted", "reason": "broken_unicode_cmap_requires_visual_read", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.534+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-44", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 2.98, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.536+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-44", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB002044"}
+{"ts_utc": "2026-12-30T09:58:24.564+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-45", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.565+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-45", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.08, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.566+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-45", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB002045"}
+{"ts_utc": "2026-12-30T09:58:24.596+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-46", "page": 1, "engine": "vlm_or_hosted", "reason": "image_only_scan_needs_ocr_or_vlm", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.597+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-46", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 2.69, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.599+00:00", "pid": 25656, "event": "document_rejected", "doc_id": "DOC-46", "reason": "unreadable_corrupt_scan_requires_rescan"}
+{"ts_utc": "2026-12-30T09:58:24.627+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-47", "page": 1, "engine": "vlm_or_hosted", "reason": "bilingual_hi+en_script", "script": "hi+en"}
+{"ts_utc": "2026-12-30T09:58:24.627+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-47", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 6.57, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.630+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-47", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB002047"}
+{"ts_utc": "2026-12-30T09:58:24.658+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-48", "page": 1, "engine": "vlm_or_hosted", "reason": "bilingual_bn+en_script", "script": "bn+en"}
+{"ts_utc": "2026-12-30T09:58:24.659+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-48", "page": 1, "engine": "vlm_or_hosted", "cost_usd": 0.012, "ms": 6.11, "used_saved_output": true}
+{"ts_utc": "2026-12-30T09:58:24.662+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-48", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB002048"}
+{"ts_utc": "2026-12-30T09:58:24.694+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-49", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.695+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-49", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 4.79, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.697+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-49", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB002049"}
+{"ts_utc": "2026-12-30T09:58:24.698+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-49", "layer": "format", "field": "kyc_verified", "reason": "kyc_not_verified"}
+{"ts_utc": "2026-12-30T09:58:24.734+00:00", "pid": 25656, "event": "engine_routed", "doc_id": "DOC-50", "page": 1, "engine": "pdfplumber_layout", "reason": "structured_table_or_multi_column_layout", "script": "en"}
+{"ts_utc": "2026-12-30T09:58:24.735+00:00", "pid": 25656, "event": "engine_call", "doc_id": "DOC-50", "page": 1, "engine": "pdfplumber_layout", "cost_usd": 0.0005, "ms": 3.79, "used_saved_output": false}
+{"ts_utc": "2026-12-30T09:58:24.737+00:00", "pid": 25656, "event": "validation_failed", "doc_id": "DOC-50", "layer": "format", "field": "ifsc", "reason": "invalid_ifsc:SYNB002050"}
+{"ts_utc": "2026-12-30T09:58:24.744+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-01", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.746+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-02", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.747+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-03", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.748+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-04", "priority": "high", "flagged_count": 10, "review_seconds": 190.0}
+{"ts_utc": "2026-12-30T09:58:24.748+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-05", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.749+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-06", "priority": "high", "flagged_count": 10, "review_seconds": 190.0}
+{"ts_utc": "2026-12-30T09:58:24.750+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-07", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.750+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-08", "priority": "high", "flagged_count": 10, "review_seconds": 190.0}
+{"ts_utc": "2026-12-30T09:58:24.751+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-09", "priority": "high", "flagged_count": 2, "review_seconds": 46.0}
+{"ts_utc": "2026-12-30T09:58:24.751+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-10", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.752+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-14", "priority": "high", "flagged_count": 9, "review_seconds": 172.0}
+{"ts_utc": "2026-12-30T09:58:24.753+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-16", "priority": "high", "flagged_count": 9, "review_seconds": 172.0}
+{"ts_utc": "2026-12-30T09:58:24.753+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-18", "priority": "high", "flagged_count": 9, "review_seconds": 172.0}
+{"ts_utc": "2026-12-30T09:58:24.755+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-24", "priority": "high", "flagged_count": 13, "review_seconds": 244.0}
+{"ts_utc": "2026-12-30T09:58:24.755+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-26", "priority": "high", "flagged_count": 13, "review_seconds": 244.0}
+{"ts_utc": "2026-12-30T09:58:24.756+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-28", "priority": "high", "flagged_count": 13, "review_seconds": 244.0}
+{"ts_utc": "2026-12-30T09:58:24.757+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-29", "priority": "high", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.758+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-33", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.758+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-34", "priority": "high", "flagged_count": 7, "review_seconds": 136.0}
+{"ts_utc": "2026-12-30T09:58:24.759+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-36", "priority": "high", "flagged_count": 7, "review_seconds": 136.0}
+{"ts_utc": "2026-12-30T09:58:24.759+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-38", "priority": "high", "flagged_count": 7, "review_seconds": 136.0}
+{"ts_utc": "2026-12-30T09:58:24.760+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-41", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.761+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-42", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.761+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-43", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.762+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-44", "priority": "high", "flagged_count": 8, "review_seconds": 154.0}
+{"ts_utc": "2026-12-30T09:58:24.763+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-45", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.763+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-46", "priority": "high", "reason": "unreadable_corrupt_scan_requires_rescan"}
+{"ts_utc": "2026-12-30T09:58:24.764+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-47", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}
+{"ts_utc": "2026-12-30T09:58:24.764+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-48", "priority": "high", "flagged_count": 8, "review_seconds": 154.0}
+{"ts_utc": "2026-12-30T09:58:24.764+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-49", "priority": "medium", "flagged_count": 2, "review_seconds": 46.0}
+{"ts_utc": "2026-12-30T09:58:24.765+00:00", "pid": 25656, "event": "routed_to_review", "doc_id": "DOC-50", "priority": "medium", "flagged_count": 1, "review_seconds": 28.0}

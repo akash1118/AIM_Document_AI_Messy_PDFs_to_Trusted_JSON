@@ -1,0 +1,167 @@
+{
+  "doc_id": "DOC-02",
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC BANK STATEMENT\nBank Name: Horizon Synthetic Bank\nAccount Holder: Rohan Kulkarni\nAccount Number: 50100123602\nIFSC: SYNB001002\nStatement Start: 2026-11-01\nStatement End: 2026-11-30\nOpening Balance: 16801.00\n\nDATE         DESCRIPTION         DEBIT      CREDIT     BALANCE\n2026-11-02  SALARY-CREDIT-1          0.00   11053.75    27854.75\n2026-11-04  MERCHANT-POS-102      2116.50       0.00    25738.25\n2026-11-06  MERCHANT-POS-103      1395.40       0.00    24342.85\n2026-11-08  MERCHANT-POS-104      1069.21       0.00    23273.64\n2026-11-10  SALARY-CREDIT-5          0.00   10517.39    33791.03\n2026-11-12  MERCHANT-POS-106      2853.92       0.00    30937.11"
+    },
+    {
+      "page": 2,
+      "text": "SYNTHETIC BANK STATEMENT (Continued - Page 2)\nAccount Number: 50100123602\nDATE         DESCRIPTION         DEBIT      CREDIT     BALANCE\n2026-11-14  MERCHANT-POS-107      2836.04       0.00    28101.07\n2026-11-16  MERCHANT-POS-108      3146.20       0.00    24954.87\n2026-11-18  SALARY-CREDIT-9          0.00    9813.24    34768.11\n2026-11-20  MERCHANT-POS-110       773.15       0.00    33994.96\n2026-11-22  MERCHANT-POS-111      1411.74       0.00    32583.22\n2026-11-24  MERCHANT-POS-112      3438.77       0.00    29144.45\n\nTotal Credits: 31384.38\nTotal Debits: 19040.93\nClosing Balance: 29144.45\nTransaction Count: 12"
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-11-02",
+      "description": "SALARY-CREDIT-1",
+      "debit": 0.0,
+      "credit": 11053.75,
+      "balance": 27854.75
+    },
+    {
+      "date": "2026-11-04",
+      "description": "MERCHANT-POS-102",
+      "debit": 2116.5,
+      "credit": 0.0,
+      "balance": 25738.25
+    },
+    {
+      "date": "2026-11-06",
+      "description": "MERCHANT-POS-103",
+      "debit": 1395.4,
+      "credit": 0.0,
+      "balance": 24342.85
+    },
+    {
+      "date": "2026-11-08",
+      "description": "MERCHANT-POS-104",
+      "debit": 1069.21,
+      "credit": 0.0,
+      "balance": 23273.64
+    },
+    {
+      "date": "2026-11-10",
+      "description": "SALARY-CREDIT-5",
+      "debit": 0.0,
+      "credit": 10517.39,
+      "balance": 33791.03
+    },
+    {
+      "date": "2026-11-12",
+      "description": "MERCHANT-POS-106",
+      "debit": 2853.92,
+      "credit": 0.0,
+      "balance": 30937.11
+    },
+    {
+      "date": "2026-11-14",
+      "description": "MERCHANT-POS-107",
+      "debit": 2836.04,
+      "credit": 0.0,
+      "balance": 28101.07
+    },
+    {
+      "date": "2026-11-16",
+      "description": "MERCHANT-POS-108",
+      "debit": 3146.2,
+      "credit": 0.0,
+      "balance": 24954.87
+    },
+    {
+      "date": "2026-11-18",
+      "description": "SALARY-CREDIT-9",
+      "debit": 0.0,
+      "credit": 9813.24,
+      "balance": 34768.11
+    },
+    {
+      "date": "2026-11-20",
+      "description": "MERCHANT-POS-110",
+      "debit": 773.15,
+      "credit": 0.0,
+      "balance": 33994.96
+    },
+    {
+      "date": "2026-11-22",
+      "description": "MERCHANT-POS-111",
+      "debit": 1411.74,
+      "credit": 0.0,
+      "balance": 32583.22
+    },
+    {
+      "date": "2026-11-24",
+      "description": "MERCHANT-POS-112",
+      "debit": 3438.77,
+      "credit": 0.0,
+      "balance": 29144.45
+    }
+  ],
+  "fields": {
+    "account_holder": {
+      "value": "Rohan Kulkarni",
+      "page": 1,
+      "quote": "Account Holder: Rohan Kulkarni",
+      "ocr_confidence": 0.96
+    },
+    "account_number": {
+      "value": "50100123602",
+      "page": 2,
+      "quote": "Account Number: 50100123602",
+      "ocr_confidence": 0.96
+    },
+    "ifsc": {
+      "value": "SYNB001002",
+      "page": 1,
+      "quote": "IFSC: SYNB001002",
+      "ocr_confidence": 0.96
+    },
+    "statement_start": {
+      "value": "2026-11-01",
+      "page": 1,
+      "quote": "Statement Start: 2026-11-01",
+      "ocr_confidence": 0.96
+    },
+    "statement_end": {
+      "value": "2026-11-30",
+      "page": 1,
+      "quote": "Statement End: 2026-11-30",
+      "ocr_confidence": 0.96
+    },
+    "opening_balance": {
+      "value": 16801.0,
+      "page": 1,
+      "quote": "Opening Balance: 16801.00",
+      "ocr_confidence": 0.96
+    },
+    "total_credits": {
+      "value": 31384.38,
+      "page": 2,
+      "quote": "Total Credits: 31384.38",
+      "ocr_confidence": 0.96
+    },
+    "total_debits": {
+      "value": 19040.93,
+      "page": 2,
+      "quote": "Total Debits: 19040.93",
+      "ocr_confidence": 0.96
+    },
+    "closing_balance": {
+      "value": 29144.45,
+      "page": 2,
+      "quote": "Closing Balance: 29144.45",
+      "ocr_confidence": 0.96
+    },
+    "transaction_count": {
+      "value": 12,
+      "page": 2,
+      "quote": "Transaction Count: 12",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.024,
+  "reject_hint": null
+}

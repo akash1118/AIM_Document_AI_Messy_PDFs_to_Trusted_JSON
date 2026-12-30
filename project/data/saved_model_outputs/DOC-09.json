@@ -1,0 +1,167 @@
+{
+  "doc_id": "DOC-09",
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC BANK STATEMENT\nBank Name: Horizon Synthetic Bank\nAccount Holder: Neha Joshi\nAccount Number: 50100124113\nIFSC: SYNB001009\nStatement Start: 2026-11-01\nStatement End: 2026-11-30\nOpening Balance: 31854.50\n\nDATE         DESCRIPTION         DEBIT      CREDIT     BALANCE\n2026-11-02  SALARY-CREDIT-1          0.00    6112.79    37967.29\n2026-11-04  MERCHANT-POS-102      2354.50       0.00    35612.79\n2026-11-06  MERCHANT-POS-103       879.33       0.00    34733.46\n2026-11-08  MERCHANT-POS-104      2481.24       0.00    32252.22\n2026-11-10  SALARY-CREDIT-5          0.00   16834.83    49087.05\n2026-11-12  MERCHANT-POS-106      3754.50       0.00    45332.55"
+    },
+    {
+      "page": 2,
+      "text": "SYNTHETIC BANK STATEMENT (Continued - Page 2)\nAccount Number: 50100124113\nDATE         DESCRIPTION         DEBIT      CREDIT     BALANCE\n2026-11-14  MERCHANT-POS-107      2410.69       0.00    42921.86\n2026-11-16  MERCHANT-POS-108      3537.70       0.00    39384.16\n2026-11-18  SALARY-CREDIT-9          0.00   15185.71    54569.87\n2026-11-20  MERCHANT-POS-110      1370.61       0.00    53199.26\n2026-11-22  MERCHANT-POS-111       917.01       0.00    52282.25\n2026-11-24  MERCHANT-POS-112      1331.87       0.00    50950.38\n\nTotal Credits: 38133.33\nTotal Debits: 19037.45\nClosing Balance: 51450.38\nTransaction Count: 12"
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-11-02",
+      "description": "SALARY-CREDIT-1",
+      "debit": 0.0,
+      "credit": 6112.79,
+      "balance": 37967.29
+    },
+    {
+      "date": "2026-11-04",
+      "description": "MERCHANT-POS-102",
+      "debit": 2354.5,
+      "credit": 0.0,
+      "balance": 35612.79
+    },
+    {
+      "date": "2026-11-06",
+      "description": "MERCHANT-POS-103",
+      "debit": 879.33,
+      "credit": 0.0,
+      "balance": 34733.46
+    },
+    {
+      "date": "2026-11-08",
+      "description": "MERCHANT-POS-104",
+      "debit": 2481.24,
+      "credit": 0.0,
+      "balance": 32252.22
+    },
+    {
+      "date": "2026-11-10",
+      "description": "SALARY-CREDIT-5",
+      "debit": 0.0,
+      "credit": 16834.83,
+      "balance": 49087.05
+    },
+    {
+      "date": "2026-11-12",
+      "description": "MERCHANT-POS-106",
+      "debit": 3754.5,
+      "credit": 0.0,
+      "balance": 45332.55
+    },
+    {
+      "date": "2026-11-14",
+      "description": "MERCHANT-POS-107",
+      "debit": 2410.69,
+      "credit": 0.0,
+      "balance": 42921.86
+    },
+    {
+      "date": "2026-11-16",
+      "description": "MERCHANT-POS-108",
+      "debit": 3537.7,
+      "credit": 0.0,
+      "balance": 39384.16
+    },
+    {
+      "date": "2026-11-18",
+      "description": "SALARY-CREDIT-9",
+      "debit": 0.0,
+      "credit": 15185.71,
+      "balance": 54569.87
+    },
+    {
+      "date": "2026-11-20",
+      "description": "MERCHANT-POS-110",
+      "debit": 1370.61,
+      "credit": 0.0,
+      "balance": 53199.26
+    },
+    {
+      "date": "2026-11-22",
+      "description": "MERCHANT-POS-111",
+      "debit": 917.01,
+      "credit": 0.0,
+      "balance": 52282.25
+    },
+    {
+      "date": "2026-11-24",
+      "description": "MERCHANT-POS-112",
+      "debit": 1331.87,
+      "credit": 0.0,
+      "balance": 50950.38
+    }
+  ],
+  "fields": {
+    "account_holder": {
+      "value": "Neha Joshi",
+      "page": 1,
+      "quote": "Account Holder: Neha Joshi",
+      "ocr_confidence": 0.96
+    },
+    "account_number": {
+      "value": "50100124113",
+      "page": 2,
+      "quote": "Account Number: 50100124113",
+      "ocr_confidence": 0.96
+    },
+    "ifsc": {
+      "value": "SYNB001009",
+      "page": 1,
+      "quote": "IFSC: SYNB001009",
+      "ocr_confidence": 0.96
+    },
+    "statement_start": {
+      "value": "2026-11-01",
+      "page": 1,
+      "quote": "Statement Start: 2026-11-01",
+      "ocr_confidence": 0.96
+    },
+    "statement_end": {
+      "value": "2026-11-30",
+      "page": 1,
+      "quote": "Statement End: 2026-11-30",
+      "ocr_confidence": 0.96
+    },
+    "opening_balance": {
+      "value": 31854.5,
+      "page": 1,
+      "quote": "Opening Balance: 31854.50",
+      "ocr_confidence": 0.96
+    },
+    "total_credits": {
+      "value": 38133.33,
+      "page": 2,
+      "quote": "Total Credits: 38133.33",
+      "ocr_confidence": 0.96
+    },
+    "total_debits": {
+      "value": 19037.45,
+      "page": 2,
+      "quote": "Total Debits: 19037.45",
+      "ocr_confidence": 0.96
+    },
+    "closing_balance": {
+      "value": 51450.38,
+      "page": 2,
+      "quote": "Closing Balance: 51450.38",
+      "ocr_confidence": 0.96
+    },
+    "transaction_count": {
+      "value": 12,
+      "page": 2,
+      "quote": "Transaction Count: 12",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.024,
+  "reject_hint": null
+}

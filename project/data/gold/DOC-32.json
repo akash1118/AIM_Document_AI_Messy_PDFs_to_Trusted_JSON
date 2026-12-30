@@ -1,0 +1,11 @@
+{
+  "doc_type": "insurance_claim",
+  "document_language": "en",
+  "claim_id": "CLM-2026-332",
+  "policy_number": "POL-IND-77032",
+  "claimant_name": "Shreya Menon",
+  "claim_type": "opd_reimbursement",
+  "incident_date": "2026-11-17",
+  "claimed_amount": 30900.0,
+  "approved_amount": 26265.0
+}

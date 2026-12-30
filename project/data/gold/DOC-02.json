@@ -1,0 +1,14 @@
+{
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "account_holder": "Rohan Kulkarni",
+  "account_number": "50100123602",
+  "ifsc": "SYNB001002",
+  "statement_start": "2026-11-01",
+  "statement_end": "2026-11-30",
+  "opening_balance": 16801.0,
+  "total_credits": 31384.38,
+  "total_debits": 19040.93,
+  "closing_balance": 29144.45,
+  "transaction_count": 12
+}

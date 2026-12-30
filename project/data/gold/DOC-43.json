@@ -1,0 +1,12 @@
+{
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "application_id": "APP-2026-543",
+  "applicant_name": "Deepak Rao",
+  "dob": "1993-08-17",
+  "pan": "PQRSX2243K",
+  "account_type": "current",
+  "ifsc": "SYNB002043",
+  "kyc_verified": true,
+  "consent_signed": true
+}

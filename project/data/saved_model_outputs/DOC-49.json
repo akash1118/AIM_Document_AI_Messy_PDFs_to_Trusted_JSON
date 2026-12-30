@@ -1,0 +1,66 @@
+{
+  "doc_id": "DOC-49",
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC ACCOUNT OPENING FORM\nApplication ID: APP-2026-549\nApplicant Name: Amitabh Bose\nDate of Birth: 1999-05-23\nPAN: PQRSX2249K\nAccount Type: current\nBranch IFSC: SYNB002049\nKYC Verified: NO\nConsent Signed: YES"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "application_id": {
+      "value": "APP-2026-549",
+      "page": 1,
+      "quote": "Application ID: APP-2026-549",
+      "ocr_confidence": 0.96
+    },
+    "applicant_name": {
+      "value": "Amitabh Bose",
+      "page": 1,
+      "quote": "Applicant Name: Amitabh Bose",
+      "ocr_confidence": 0.96
+    },
+    "dob": {
+      "value": "1999-05-23",
+      "page": 1,
+      "quote": "Date of Birth: 1999-05-23",
+      "ocr_confidence": 0.96
+    },
+    "pan": {
+      "value": "PQRSX2249K",
+      "page": 1,
+      "quote": "PAN: PQRSX2249K",
+      "ocr_confidence": 0.96
+    },
+    "account_type": {
+      "value": "current",
+      "page": 1,
+      "quote": "Account Type: current",
+      "ocr_confidence": 0.96
+    },
+    "ifsc": {
+      "value": "SYNB002049",
+      "page": 1,
+      "quote": "Branch IFSC: SYNB002049",
+      "ocr_confidence": 0.96
+    },
+    "kyc_verified": {
+      "value": false,
+      "page": 1,
+      "quote": "KYC Verified: NO",
+      "ocr_confidence": 0.96
+    },
+    "consent_signed": {
+      "value": true,
+      "page": 1,
+      "quote": "Consent Signed: YES",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

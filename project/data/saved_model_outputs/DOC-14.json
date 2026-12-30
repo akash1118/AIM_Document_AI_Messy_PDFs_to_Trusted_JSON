@@ -1,0 +1,83 @@
+{
+  "doc_id": "DOC-14",
+  "doc_type": "gst_invoice",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC GST TAX INVOICE\nInvoice Number: INV-2026-1014\nInvoice Date: 2026-11-24\nVendor Name: Eastern Paper Works\nGSTIN: 27AABCS1248A1Z5\nBuyer Name: Shreya Menon\n\nITEM                 QTY   RATE       AMOUNT\nCloud Hosting Units    2     2900.00     5800.00\nSupport Retainer       1     2900.00     2900.00\n\nSubtotal: 8700.00\nCGST: 783.00\nSGST: 783.00\nGrand Total: 10266.00"
+    }
+  ],
+  "transactions": [
+    {
+      "item": "Cloud Hosting Units",
+      "qty": 2,
+      "rate": 2900.0
+    },
+    {
+      "item": "Support Retainer",
+      "qty": 1,
+      "rate": 2900.0
+    }
+  ],
+  "fields": {
+    "invoice_number": {
+      "value": "INV-2026-1014",
+      "page": 1,
+      "quote": "Invoice Number: INV-2026-1014",
+      "ocr_confidence": 0.84
+    },
+    "invoice_date": {
+      "value": "2026-11-24",
+      "page": 1,
+      "quote": "Invoice Date: 2026-11-24",
+      "ocr_confidence": 0.84
+    },
+    "vendor_name": {
+      "value": "Eastern Paper Works",
+      "page": 1,
+      "quote": "Vendor Name: Eastern Paper Works",
+      "ocr_confidence": 0.84
+    },
+    "gstin": {
+      "value": "27AABCS1248A1Z5",
+      "page": 1,
+      "quote": "GSTIN: 27AABCS1248A1Z5",
+      "ocr_confidence": 0.84
+    },
+    "buyer_name": {
+      "value": "Shreya Menon",
+      "page": 1,
+      "quote": "Buyer Name: Shreya Menon",
+      "ocr_confidence": 0.84
+    },
+    "subtotal": {
+      "value": 8700.0,
+      "page": 1,
+      "quote": "Subtotal: 8700.00",
+      "ocr_confidence": 0.84
+    },
+    "cgst": {
+      "value": 783.0,
+      "page": 1,
+      "quote": "CGST: 783.00",
+      "ocr_confidence": 0.84
+    },
+    "sgst": {
+      "value": 783.0,
+      "page": 1,
+      "quote": "SGST: 783.00",
+      "ocr_confidence": 0.84
+    },
+    "grand_total": {
+      "value": 10266.0,
+      "page": 1,
+      "quote": "Grand Total: 10266.00",
+      "ocr_confidence": 0.84
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

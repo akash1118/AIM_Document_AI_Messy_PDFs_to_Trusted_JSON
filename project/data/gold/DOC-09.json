@@ -1,0 +1,14 @@
+{
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "account_holder": "Neha Joshi",
+  "account_number": "50100124113",
+  "ifsc": "SYNB001009",
+  "statement_start": "2026-11-01",
+  "statement_end": "2026-11-30",
+  "opening_balance": 31854.5,
+  "total_credits": 38133.33,
+  "total_debits": 19037.45,
+  "closing_balance": 51450.38,
+  "transaction_count": 12
+}

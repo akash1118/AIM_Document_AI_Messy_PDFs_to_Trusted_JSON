@@ -1,0 +1,13 @@
+{
+  "doc_type": "gst_invoice",
+  "document_language": "en",
+  "invoice_number": "INV-2026-1020",
+  "invoice_date": "2026-11-15",
+  "vendor_name": "Deccan Supplies Pvt Ltd",
+  "gstin": "27AABCS1254A1Z5",
+  "buyer_name": "Priya Banerjee",
+  "subtotal": 10400.0,
+  "cgst": 936.0,
+  "sgst": 936.0,
+  "grand_total": 12272.0
+}

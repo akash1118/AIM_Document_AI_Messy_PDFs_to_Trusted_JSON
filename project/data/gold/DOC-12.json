@@ -1,0 +1,13 @@
+{
+  "doc_type": "gst_invoice",
+  "document_language": "en",
+  "invoice_number": "INV-2026-1012",
+  "invoice_date": "2026-11-22",
+  "vendor_name": "Deccan Supplies Pvt Ltd",
+  "gstin": "27AABCS1246A1Z5",
+  "buyer_name": "Pooja Reddy",
+  "subtotal": 7800.0,
+  "cgst": 702.0,
+  "sgst": 702.0,
+  "grand_total": 9204.0
+}

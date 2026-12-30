@@ -1,0 +1,60 @@
+{
+  "doc_id": "DOC-38",
+  "doc_type": "insurance_claim",
+  "document_language": "bn+en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "বীমা দাবি ফর্ম / Insurance Claim Form\nClaim ID: CLM-2026-338\nPolicy Number: POL-IND-77038\nClaimant Name: Priya Banerjee\nClaim Type: opd_reimbursement\nIncident Date: 2026-11-23\nClaimed Amount: 37100.00\nApproved Amount: 38600.00\nHospital Note: Synthetic diagnostic summary for training use only.\nদাবিকৃত অর্থ / Claimed Amount: ৩৭১০০.০০"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "claim_id": {
+      "value": "CLM-2026-338",
+      "page": 1,
+      "quote": "Claim ID: CLM-2026-338",
+      "ocr_confidence": 0.8
+    },
+    "policy_number": {
+      "value": "POL-IND-77038",
+      "page": 1,
+      "quote": "Policy Number: POL-IND-77038",
+      "ocr_confidence": 0.8
+    },
+    "claimant_name": {
+      "value": "Priya Banerjee",
+      "page": 1,
+      "quote": "Claimant Name: Priya Banerjee",
+      "ocr_confidence": 0.8
+    },
+    "claim_type": {
+      "value": "opd_reimbursement",
+      "page": 1,
+      "quote": "Claim Type: opd_reimbursement",
+      "ocr_confidence": 0.8
+    },
+    "incident_date": {
+      "value": "2026-11-23",
+      "page": 1,
+      "quote": "Incident Date: 2026-11-23",
+      "ocr_confidence": 0.8
+    },
+    "claimed_amount": {
+      "value": 37100.0,
+      "page": 1,
+      "quote": "Claimed Amount: 37100.00",
+      "ocr_confidence": 0.8
+    },
+    "approved_amount": {
+      "value": 38600.0,
+      "page": 1,
+      "quote": "Approved Amount: 38600.00",
+      "ocr_confidence": 0.8
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

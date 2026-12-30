@@ -1,0 +1,11 @@
+{
+  "doc_type": "insurance_claim",
+  "document_language": "en",
+  "claim_id": "CLM-2026-340",
+  "policy_number": "POL-IND-77040",
+  "claimant_name": "Ananya Iyer",
+  "claim_type": "motor_damage",
+  "incident_date": "2026-11-05",
+  "claimed_amount": 18500.0,
+  "approved_amount": 15725.0
+}

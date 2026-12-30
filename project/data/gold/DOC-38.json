@@ -1,0 +1,11 @@
+{
+  "doc_type": "insurance_claim",
+  "document_language": "bn+en",
+  "claim_id": "CLM-2026-338",
+  "policy_number": "POL-IND-77038",
+  "claimant_name": "Priya Banerjee",
+  "claim_type": "opd_reimbursement",
+  "incident_date": "2026-11-23",
+  "claimed_amount": 37100.0,
+  "approved_amount": 38600.0
+}

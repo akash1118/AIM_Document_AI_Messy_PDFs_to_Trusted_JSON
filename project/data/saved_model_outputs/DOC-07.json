@@ -1,0 +1,167 @@
+{
+  "doc_id": "DOC-07",
+  "doc_type": "bank_statement",
+  "document_language": "hi+en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "बैंक विवरण / Bank Statement\nBank Name: Horizon Synthetic Bank\nखाताधारक / Account Holder: Kavita Chatterjee\nLocalized Sample Total: ४४९२१.६८\nAccount Holder: Kavita Chatterjee\nAccount Number: 50100123967\nIFSC: SYNB001007\nStatement Start: 2026-11-01\nStatement End: 2026-11-30\nOpening Balance: 27553.50\n\nDATE         DESCRIPTION         DEBIT      CREDIT     BALANCE\n2026-11-02  SALARY-CREDIT-1          0.00   15911.12    43464.62\n2026-11-04  MERCHANT-POS-102      3481.74       0.00    39982.88\n2026-11-06  MERCHANT-POS-103      2737.84       0.00    37245.04\n2026-11-08  MERCHANT-POS-104      3793.23       0.00    33451.81\n2026-11-10  SALARY-CREDIT-5          0.00   14252.59    47704.40\n2026-11-12  MERCHANT-POS-106      3515.16       0.00    44189.24"
+    },
+    {
+      "page": 2,
+      "text": "बैंक विवरण / Bank Statement (Continued - Page 2)\nAccount Number: 50100123967\nDATE         DESCRIPTION         DEBIT      CREDIT     BALANCE\n2026-11-14  MERCHANT-POS-107      1409.04       0.00    42780.20\n2026-11-16  MERCHANT-POS-108      4114.25       0.00    38665.95\n2026-11-18  SALARY-CREDIT-9          0.00   12691.61    51357.56\n2026-11-20  MERCHANT-POS-110      2608.90       0.00    48748.66\n2026-11-22  MERCHANT-POS-111      2206.87       0.00    46541.79\n2026-11-24  MERCHANT-POS-112      1620.11       0.00    44921.68\n\nTotal Credits: 42855.32\nTotal Debits: 25487.14\nClosing Balance: 44921.68\nTransaction Count: 12"
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-11-02",
+      "description": "SALARY-CREDIT-1",
+      "debit": 0.0,
+      "credit": 15911.12,
+      "balance": 43464.62
+    },
+    {
+      "date": "2026-11-04",
+      "description": "MERCHANT-POS-102",
+      "debit": 3481.74,
+      "credit": 0.0,
+      "balance": 39982.88
+    },
+    {
+      "date": "2026-11-06",
+      "description": "MERCHANT-POS-103",
+      "debit": 2737.84,
+      "credit": 0.0,
+      "balance": 37245.04
+    },
+    {
+      "date": "2026-11-08",
+      "description": "MERCHANT-POS-104",
+      "debit": 3793.23,
+      "credit": 0.0,
+      "balance": 33451.81
+    },
+    {
+      "date": "2026-11-10",
+      "description": "SALARY-CREDIT-5",
+      "debit": 0.0,
+      "credit": 14252.59,
+      "balance": 47704.4
+    },
+    {
+      "date": "2026-11-12",
+      "description": "MERCHANT-POS-106",
+      "debit": 3515.16,
+      "credit": 0.0,
+      "balance": 44189.24
+    },
+    {
+      "date": "2026-11-14",
+      "description": "MERCHANT-POS-107",
+      "debit": 1409.04,
+      "credit": 0.0,
+      "balance": 42780.2
+    },
+    {
+      "date": "2026-11-16",
+      "description": "MERCHANT-POS-108",
+      "debit": 4114.25,
+      "credit": 0.0,
+      "balance": 38665.95
+    },
+    {
+      "date": "2026-11-18",
+      "description": "SALARY-CREDIT-9",
+      "debit": 0.0,
+      "credit": 12691.61,
+      "balance": 51357.56
+    },
+    {
+      "date": "2026-11-20",
+      "description": "MERCHANT-POS-110",
+      "debit": 2608.9,
+      "credit": 0.0,
+      "balance": 48748.66
+    },
+    {
+      "date": "2026-11-22",
+      "description": "MERCHANT-POS-111",
+      "debit": 2206.87,
+      "credit": 0.0,
+      "balance": 46541.79
+    },
+    {
+      "date": "2026-11-24",
+      "description": "MERCHANT-POS-112",
+      "debit": 1620.11,
+      "credit": 0.0,
+      "balance": 44921.68
+    }
+  ],
+  "fields": {
+    "account_holder": {
+      "value": "Kavita Chatterjee",
+      "page": 1,
+      "quote": "खाताधारक / Account Holder: Kavita Chatterjee",
+      "ocr_confidence": 0.87
+    },
+    "account_number": {
+      "value": "50100123967",
+      "page": 2,
+      "quote": "Account Number: 50100123967",
+      "ocr_confidence": 0.87
+    },
+    "ifsc": {
+      "value": "SYNB001007",
+      "page": 1,
+      "quote": "IFSC: SYNB001007",
+      "ocr_confidence": 0.87
+    },
+    "statement_start": {
+      "value": "2026-11-01",
+      "page": 1,
+      "quote": "Statement Start: 2026-11-01",
+      "ocr_confidence": 0.87
+    },
+    "statement_end": {
+      "value": "2026-11-30",
+      "page": 1,
+      "quote": "Statement End: 2026-11-30",
+      "ocr_confidence": 0.87
+    },
+    "opening_balance": {
+      "value": 27553.5,
+      "page": 1,
+      "quote": "Opening Balance: 27553.50",
+      "ocr_confidence": 0.87
+    },
+    "total_credits": {
+      "value": 42855.32,
+      "page": 2,
+      "quote": "Total Credits: 42855.32",
+      "ocr_confidence": 0.87
+    },
+    "total_debits": {
+      "value": 25487.14,
+      "page": 2,
+      "quote": "Total Debits: 25487.14",
+      "ocr_confidence": 0.87
+    },
+    "closing_balance": {
+      "value": 44921.68,
+      "page": 2,
+      "quote": "Closing Balance: 44921.68",
+      "ocr_confidence": 0.87
+    },
+    "transaction_count": {
+      "value": 12,
+      "page": 2,
+      "quote": "Transaction Count: 12",
+      "ocr_confidence": 0.87
+    }
+  },
+  "estimated_api_cost_usd": 0.024,
+  "reject_hint": null
+}

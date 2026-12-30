@@ -1,0 +1,14 @@
+{
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "account_holder": "Meera Nair",
+  "account_number": "50100123529",
+  "ifsc": "SYNB001001",
+  "statement_start": "2026-11-01",
+  "statement_end": "2026-11-30",
+  "opening_balance": 14650.5,
+  "total_credits": 28804.76,
+  "total_debits": 24835.31,
+  "closing_balance": 18619.95,
+  "transaction_count": 12
+}

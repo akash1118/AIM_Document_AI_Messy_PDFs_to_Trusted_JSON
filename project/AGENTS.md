@@ -1,0 +1,3 @@
+# Document AI lab instructions
+
+Use Python 3.12+ (verified locally on 3.13.1) and run commands from the project root. Use synthetic data only — never commit real customer statements, invoices, salary slips, claim forms, or account-opening forms. Keep the MixedBatch-50 manifest, independent `data/gold/` labels, pinned versions, prompts/schemas, and `data/matching_rules.md` fixed across benchmark comparisons. Read optional hosted-model keys only from the environment or ignored `.env` file, enforce `DOCAI_SPEND_CAP_USD`, and never print secrets, raw prompts, or raw payloads into traces. Run `python -m unittest discover -s tests -v` before submission; all tests run offline on a CPU.

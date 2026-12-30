@@ -1,0 +1,60 @@
+{
+  "doc_id": "DOC-31",
+  "doc_type": "insurance_claim",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC INSURANCE CLAIM FORM\nClaim ID: CLM-2026-331\nPolicy Number: POL-IND-77031\nClaimant Name: Amitabh Bose\nClaim Type: motor_damage\nIncident Date: 2026-11-16\nClaimed Amount: 24700.00\nApproved Amount: 20995.00\nHospital Note: Synthetic diagnostic summary for training use only."
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "claim_id": {
+      "value": "CLM-2026-331",
+      "page": 1,
+      "quote": "Claim ID: CLM-2026-331",
+      "ocr_confidence": 0.96
+    },
+    "policy_number": {
+      "value": "POL-IND-77031",
+      "page": 1,
+      "quote": "Policy Number: POL-IND-77031",
+      "ocr_confidence": 0.96
+    },
+    "claimant_name": {
+      "value": "Amitabh Bose",
+      "page": 1,
+      "quote": "Claimant Name: Amitabh Bose",
+      "ocr_confidence": 0.96
+    },
+    "claim_type": {
+      "value": "motor_damage",
+      "page": 1,
+      "quote": "Claim Type: motor_damage",
+      "ocr_confidence": 0.96
+    },
+    "incident_date": {
+      "value": "2026-11-16",
+      "page": 1,
+      "quote": "Incident Date: 2026-11-16",
+      "ocr_confidence": 0.96
+    },
+    "claimed_amount": {
+      "value": 24700.0,
+      "page": 1,
+      "quote": "Claimed Amount: 24700.00",
+      "ocr_confidence": 0.96
+    },
+    "approved_amount": {
+      "value": 20995.0,
+      "page": 1,
+      "quote": "Approved Amount: 20995.00",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

@@ -1,0 +1,11 @@
+{
+  "doc_type": "insurance_claim",
+  "document_language": "en",
+  "claim_id": "CLM-2026-336",
+  "policy_number": "POL-IND-77036",
+  "claimant_name": "Meera Nair",
+  "claim_type": "hospitalization",
+  "incident_date": "2026-11-21",
+  "claimed_amount": 24700.0,
+  "approved_amount": 20995.0
+}

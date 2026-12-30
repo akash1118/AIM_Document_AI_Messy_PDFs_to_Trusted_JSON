@@ -1,0 +1,13 @@
+{
+  "doc_type": "gst_invoice",
+  "document_language": "en",
+  "invoice_number": "INV-2026-1016",
+  "invoice_date": "2026-11-11",
+  "vendor_name": "Deccan Supplies Pvt Ltd",
+  "gstin": "27AABCS1250A1Z5",
+  "buyer_name": "Divya Kapoor",
+  "subtotal": 9350.0,
+  "cgst": 841.5,
+  "sgst": 841.5,
+  "grand_total": 11033.0
+}

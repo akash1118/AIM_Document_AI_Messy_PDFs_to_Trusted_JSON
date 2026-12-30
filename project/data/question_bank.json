@@ -1,0 +1,225 @@
+{
+  "pass_target_pct": 70,
+  "videos": [
+    {
+      "video": 1,
+      "module": "Failure modes",
+      "title": "Why your PDF pipeline lies: 7 failure modes",
+      "runtime_min": 28,
+      "questions": [
+        {
+          "id": "V1-Q1",
+          "question": "A scanned PDF returns an empty string from PyMuPDF get_text(). Which failure mode is this?",
+          "options": ["F1_scanned_image_only", "F2_broken_unicode_cmap", "F3_multi_column_reading_order", "F4_borderless_or_split_table"],
+          "answer_index": 0,
+          "explanation": "Scanned image-only PDFs store raster pixels with no embedded text layer, so text parsers return empty text."
+        },
+        {
+          "id": "V1-Q2",
+          "question": "Why is a silent wrong extraction more dangerous than a hard crash in BFSI operations?",
+          "options": ["Crashes use more CPU", "Wrong values flow into lending or payout decisions without alerting a reviewer", "JSON files become larger", "Crashes delete the source PDF"],
+          "answer_index": 1,
+          "explanation": "A pipeline that returns plausible-looking but corrupted numbers hides errors until audit or monetary loss occurs."
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "module": "Engines",
+      "title": "Parsers, OCR or vision models, page by page",
+      "runtime_min": 30,
+      "questions": [
+        {
+          "id": "V2-Q1",
+          "question": "What is the key cost-control principle behind page-by-page engine routing?",
+          "options": ["Always send every page to a vision model", "Route each page to the cheapest engine that reads it reliably", "Use only one OCR engine for the entire batch", "Skip pages that contain images"],
+          "answer_index": 1,
+          "explanation": "Mixed PDFs often combine clean digital pages and messy scanned annexures; routing per page keeps cost and latency low."
+        },
+        {
+          "id": "V2-Q2",
+          "question": "Why must hosted document-model calls enforce a hard spend cap?",
+          "options": ["To improve OCR contrast", "To prevent accidental runaway API bills during loops or batch reruns", "To satisfy PDF/A formatting", "To bypass language packs"],
+          "answer_index": 1,
+          "explanation": "A spend cap fails loudly before budget is exceeded, while saved model outputs keep CPU labs reproducible."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "module": "Engines",
+      "title": "Tables: bank statements that reconcile",
+      "runtime_min": 30,
+      "questions": [
+        {
+          "id": "V3-Q1",
+          "question": "Which invariant proves a bank statement table extraction did not silently drop or flip a transaction?",
+          "options": ["Row count is even", "opening_balance + total_credits - total_debits == closing_balance", "PDF has fewer than 5 pages", "All descriptions are ASCII"],
+          "answer_index": 1,
+          "explanation": "Arithmetic reconciliation across running balances and summary totals catches dropped rows, split pages, and Dr/Cr sign flips."
+        },
+        {
+          "id": "V3-Q2",
+          "question": "Why do multi-page bank statements commonly break naive table parsers?",
+          "options": ["They never contain numbers", "Repeated headers, page breaks, and missing vertical gridlines split logical rows across pages", "They always use encrypted fonts", "They store totals as XML comments"],
+          "answer_index": 1,
+          "explanation": "Borderless tables and repeated headers cause dropped rows, merged cells, or header text parsed as transactions."
+        }
+      ]
+    },
+    {
+      "video": 4,
+      "module": "Schema and sources",
+      "title": "Schema first with Pydantic and JSON Schema",
+      "runtime_min": 30,
+      "questions": [
+        {
+          "id": "V4-Q1",
+          "question": "What does a strict Pydantic v2 + JSON Schema contract guarantee?",
+          "options": ["100% factual accuracy", "Valid field types, required keys, and allowed structures — not truth of the value", "Zero OCR errors on Bengali scans", "Free VLM inference"],
+          "answer_index": 1,
+          "explanation": "Schema enforcement prevents malformed shapes and type surprises, but validation and evidence checks are still required for trust."
+        },
+        {
+          "id": "V4-Q2",
+          "question": "When a document cannot meet required schema invariants, what should the pipeline emit?",
+          "options": ["Empty JSON with exit code 0", "Guessed values marked accepted", "A reasoned rejection describing why extraction was rejected", "A truncated string"],
+          "answer_index": 2,
+          "explanation": "Every document yields either schema-valid JSON or a reasoned rejection so downstream systems never ingest silent garbage."
+        }
+      ]
+    },
+    {
+      "video": 5,
+      "module": "Schema and sources",
+      "title": "Every field needs a receipt: page evidence",
+      "runtime_min": 28,
+      "questions": [
+        {
+          "id": "V5-Q1",
+          "question": "What constitutes verified page evidence for a non-null extracted field?",
+          "options": ["An integer confidence of 0.99 from the model", "A valid 1-indexed page number and quote verified against that page's actual text/blocks", "A link to the course README", "A hash of the output JSON"],
+          "answer_index": 1,
+          "explanation": "Verifying the cited quote on the cited page prevents hallucinated citations and gives human reviewers an instant audit receipt."
+        },
+        {
+          "id": "V5-Q2",
+          "question": "What is the proposed capstone target for citation coverage on non-null fields?",
+          "options": ["At least 50%", "At least 70%", "At least 95%", "At least 10%"],
+          "answer_index": 2,
+          "explanation": "MixedBatch-50 proposes that at least 95% of non-null fields carry verified page evidence."
+        }
+      ]
+    },
+    {
+      "video": 6,
+      "module": "Validation and review",
+      "title": "Validation that catches real errors",
+      "runtime_min": 28,
+      "questions": [
+        {
+          "id": "V6-Q1",
+          "question": "Which three validation layers are taught in Module 4?",
+          "options": ["Color, font, margin", "Format, arithmetic, and cross-document rules", "Compression, hashing, signing", "Prompting, temperature, top-p"],
+          "answer_index": 1,
+          "explanation": "Combining format checks (GSTIN/PAN/IFSC/dates), arithmetic invariants, and cross-document consistency catches real operational errors."
+        },
+        {
+          "id": "V6-Q2",
+          "question": "An invoice lists subtotal 10000, CGST 900, SGST 900, and grand_total 12800. Which rule layer catches this?",
+          "options": ["Format rule", "Arithmetic rule", "Language detection rule", "DPI check"],
+          "answer_index": 1,
+          "explanation": "Each individual number is format-valid, yet 10000 + 900 + 900 != 12800 — caught immediately by arithmetic validation."
+        }
+      ]
+    },
+    {
+      "video": 7,
+      "module": "Validation and review",
+      "title": "Confidence and review queues",
+      "runtime_min": 28,
+      "questions": [
+        {
+          "id": "V7-Q1",
+          "question": "Why should confidence scoring NOT rely solely on a model's self-reported score?",
+          "options": ["Models never emit floats", "Models are often overconfident on OCR errors and hallucinated digits", "Self-reported scores are always 0.0", "Reviewers cannot read percentages"],
+          "answer_index": 1,
+          "explanation": "Calibrated routing combines engine reliability, OCR score, evidence verification score, and deterministic rule pass/fail signals."
+        },
+        {
+          "id": "V7-Q2",
+          "question": "What does sending 100% of documents to human review optimize, and what does it break?",
+          "options": ["Breaks recall", "Minimizes escape rate but explodes review volume and cost per page", "Reduces PDF file size", "Fixes broken CMap fonts"],
+          "answer_index": 1,
+          "explanation": "Good review queues balance low escape rate against manageable review volume and realistic human-time cost per page."
+        }
+      ]
+    },
+    {
+      "video": 8,
+      "module": "Multilingual and metrics",
+      "title": "Hindi, Bengali and bad scans",
+      "runtime_min": 28,
+      "questions": [
+        {
+          "id": "V8-Q1",
+          "question": "Why must OCR error rates be reported separately for English, Hindi, and Bengali?",
+          "options": ["Bengali uses fewer vowels", "Overall averages hide uneven Bengali and Hindi OCR error rates on conjuncts and matras", "English PDFs never fail", "ISO standards ban combined tables"],
+          "answer_index": 1,
+          "explanation": "Aggregating all languages masks real performance degradation on Indic scripts, so CER/WER is measured per language."
+        },
+        {
+          "id": "V8-Q2",
+          "question": "What must happen to Devanagari (०-९) and Bengali (০-৯) numerals before numeric arithmetic checks?",
+          "options": ["Delete them", "Normalize them to ASCII digits 0-9 while keeping original raw quotes as evidence", "Multiply by 10", "Convert to Roman numerals"],
+          "answer_index": 1,
+          "explanation": "Normalizing numerals enables reliable arithmetic validation while preserving exact original quotes for page-evidence receipts."
+        }
+      ]
+    },
+    {
+      "video": 9,
+      "module": "Multilingual and metrics",
+      "title": "Measure it: precision, recall, cost per page",
+      "runtime_min": 28,
+      "questions": [
+        {
+          "id": "V9-Q1",
+          "question": "What is escape rate in a Document AI pipeline?",
+          "options": ["Pages that timed out", "Incorrect fields that slipped through validation into auto-accept without human review", "PDFs encrypted with passwords", "Reviewers who skipped a ticket"],
+          "answer_index": 1,
+          "explanation": "Escape rate quantifies silent failures that bypassed the review queue and reached downstream systems."
+        },
+        {
+          "id": "V9-Q2",
+          "question": "Why does true cost per page include human review time?",
+          "options": ["Reviewers also run GPUs", "A cheap OCR engine that triggers heavy manual fixing can cost more per page than a pricier reliable engine", "API invoices include wages", "JSON validation charges per byte"],
+          "answer_index": 1,
+          "explanation": "Total cost per page = engine/compute cost + (review_seconds / 3600) * reviewer_hourly_rate."
+        }
+      ]
+    },
+    {
+      "video": 10,
+      "module": "Capstone",
+      "title": "Capstone: 50 messy documents to trusted JSON",
+      "runtime_min": 42,
+      "questions": [
+        {
+          "id": "V10-Q1",
+          "question": "Which document mix makes up MixedBatch-50?",
+          "options": ["50 English invoices", "Statements, GST invoices, salary slips, claims, and account-opening forms (50 total, 10 bilingual)", "50 scanned handwritten letters", "25 resumes and 25 contracts"],
+          "answer_index": 1,
+          "explanation": "MixedBatch-50 contains 10 synthetic documents of each of the 5 BFSI types, with 10 bilingual Hindi/Bengali documents across the batch."
+        },
+        {
+          "id": "V10-Q2",
+          "question": "Which deliverable proves reproducibility in the capstone rubric?",
+          "options": ["A screenshot of the editor", "A clean-environment rerun from pinned versions producing matching metrics and ten explained failures", "Deleting the gold labels", "Running only on a GPU"],
+          "answer_index": 1,
+          "explanation": "Reproducible evaluation requires pinned versions, frozen matching rules, explained failures, and a clean-environment rerun."
+        }
+      ]
+    }
+  ]
+}

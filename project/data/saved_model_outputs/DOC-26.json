@@ -1,0 +1,96 @@
+{
+  "doc_id": "DOC-26",
+  "doc_type": "salary_slip",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC SALARY SLIP\nEmployer Name: Indus Retail Ops\nEmployee Name: Kavita Chatterjee\nEmployee ID: EMP-4026\nPAN: ABCDE1226F\nPay Period: 2026-11\n\nBasic Pay: 49000.00\nHRA: 19600.00\nAllowances: 8500.00\nGross Pay: 77100.00\nPF Deduction: 5880.00\nTDS Deduction: 6168.00\nTotal Deductions: 12048.00\nNet Pay: 65052.00"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "employer_name": {
+      "value": "Indus Retail Ops",
+      "page": 1,
+      "quote": "Employer Name: Indus Retail Ops",
+      "ocr_confidence": 0.78
+    },
+    "employee_name": {
+      "value": "Kavita Chatterjee",
+      "page": 1,
+      "quote": "Employee Name: Kavita Chatterjee",
+      "ocr_confidence": 0.78
+    },
+    "employee_id": {
+      "value": "EMP-4026",
+      "page": 1,
+      "quote": "Employee ID: EMP-4026",
+      "ocr_confidence": 0.78
+    },
+    "pan": {
+      "value": "ABCDE1226F",
+      "page": 1,
+      "quote": "PAN: ABCDE1226F",
+      "ocr_confidence": 0.78
+    },
+    "pay_period": {
+      "value": "2026-11",
+      "page": 1,
+      "quote": "Pay Period: 2026-11",
+      "ocr_confidence": 0.78
+    },
+    "basic_pay": {
+      "value": 49000.0,
+      "page": 1,
+      "quote": "Basic Pay: 49000.00",
+      "ocr_confidence": 0.78
+    },
+    "hra": {
+      "value": 19600.0,
+      "page": 1,
+      "quote": "HRA: 19600.00",
+      "ocr_confidence": 0.78
+    },
+    "allowances": {
+      "value": 8500.0,
+      "page": 1,
+      "quote": "Allowances: 8500.00",
+      "ocr_confidence": 0.78
+    },
+    "gross_pay": {
+      "value": 77100.0,
+      "page": 1,
+      "quote": "Gross Pay: 77100.00",
+      "ocr_confidence": 0.78
+    },
+    "pf_deduction": {
+      "value": 5880.0,
+      "page": 1,
+      "quote": "PF Deduction: 5880.00",
+      "ocr_confidence": 0.78
+    },
+    "tds_deduction": {
+      "value": 6168.0,
+      "page": 1,
+      "quote": "TDS Deduction: 6168.00",
+      "ocr_confidence": 0.78
+    },
+    "total_deductions": {
+      "value": 12048.0,
+      "page": 1,
+      "quote": "Total Deductions: 12048.00",
+      "ocr_confidence": 0.78
+    },
+    "net_pay": {
+      "value": 65052.0,
+      "page": 1,
+      "quote": "Net Pay: 65052.00",
+      "ocr_confidence": 0.78
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

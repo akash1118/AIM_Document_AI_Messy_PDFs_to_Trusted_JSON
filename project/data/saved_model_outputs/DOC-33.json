@@ -1,0 +1,60 @@
+{
+  "doc_id": "DOC-33",
+  "doc_type": "insurance_claim",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC INSURANCE CLAIM FORM\nClaim ID: CLM-2026-333\nPolicy Number: POL-IND-77033\nClaimant Name: Rajesh Khanna\nClaim Type: hospitalization\nIncident Date: 2026-11-18\nClaimed Amount: 37100.00\nApproved Amount: 31535.00\nHospital Note: Synthetic diagnostic summary for training use only."
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "claim_id": {
+      "value": "CLM-2026-333",
+      "page": 1,
+      "quote": "Claim ID: CLM-2026-333",
+      "ocr_confidence": 0.88
+    },
+    "policy_number": {
+      "value": "POL-IND-77033",
+      "page": 1,
+      "quote": "Policy Number: POL-IND-77033",
+      "ocr_confidence": 0.88
+    },
+    "claimant_name": {
+      "value": "Rajesh Khanna",
+      "page": 1,
+      "quote": "Claimant Name: Rajesh Khanna",
+      "ocr_confidence": 0.88
+    },
+    "claim_type": {
+      "value": "hospitalization",
+      "page": 1,
+      "quote": "Claim Type: hospitalization",
+      "ocr_confidence": 0.88
+    },
+    "incident_date": {
+      "value": "2026-11-18",
+      "page": 1,
+      "quote": "Incident Date: 2026-11-18",
+      "ocr_confidence": 0.88
+    },
+    "claimed_amount": {
+      "value": 37600.0,
+      "page": 1,
+      "quote": "Claimed Amount: 37100.00",
+      "ocr_confidence": 0.83
+    },
+    "approved_amount": {
+      "value": 31535.0,
+      "page": 1,
+      "quote": "Approved Amount: 31535.00",
+      "ocr_confidence": 0.88
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

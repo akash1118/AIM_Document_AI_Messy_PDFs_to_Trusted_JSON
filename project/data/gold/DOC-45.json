@@ -1,0 +1,12 @@
+{
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "application_id": "APP-2026-545",
+  "applicant_name": "Karan Mehta",
+  "dob": "1995-01-19",
+  "pan": "PQRSX2245K",
+  "account_type": "savings",
+  "ifsc": "SYNB002045",
+  "kyc_verified": true,
+  "consent_signed": true
+}

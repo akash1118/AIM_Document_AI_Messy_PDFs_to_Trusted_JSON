@@ -1,0 +1,60 @@
+{
+  "doc_id": "DOC-32",
+  "doc_type": "insurance_claim",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC INSURANCE CLAIM FORM\nClaim ID: CLM-2026-332\nPolicy Number: POL-IND-77032\nClaimant Name: Shreya Menon\nClaim Type: opd_reimbursement\nIncident Date: 2026-11-17\nClaimed Amount: 30900.00\nApproved Amount: 26265.00\nHospital Note: Synthetic diagnostic summary for training use only."
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "claim_id": {
+      "value": "CLM-2026-332",
+      "page": 1,
+      "quote": "Claim ID: CLM-2026-332",
+      "ocr_confidence": 0.96
+    },
+    "policy_number": {
+      "value": "POL-IND-77032",
+      "page": 1,
+      "quote": "Policy Number: POL-IND-77032",
+      "ocr_confidence": 0.96
+    },
+    "claimant_name": {
+      "value": "Shreya Menon",
+      "page": 1,
+      "quote": "Claimant Name: Shreya Menon",
+      "ocr_confidence": 0.96
+    },
+    "claim_type": {
+      "value": "opd_reimbursement",
+      "page": 1,
+      "quote": "Claim Type: opd_reimbursement",
+      "ocr_confidence": 0.96
+    },
+    "incident_date": {
+      "value": "2026-11-17",
+      "page": 1,
+      "quote": "Incident Date: 2026-11-17",
+      "ocr_confidence": 0.96
+    },
+    "claimed_amount": {
+      "value": 30900.0,
+      "page": 1,
+      "quote": "Claimed Amount: 30900.00",
+      "ocr_confidence": 0.96
+    },
+    "approved_amount": {
+      "value": 26265.0,
+      "page": 1,
+      "quote": "Approved Amount: 26265.00",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

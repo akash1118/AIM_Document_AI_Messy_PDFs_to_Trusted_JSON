@@ -1,0 +1,13 @@
+{
+  "doc_type": "gst_invoice",
+  "document_language": "en",
+  "invoice_number": "INV-2026-1014",
+  "invoice_date": "2026-11-24",
+  "vendor_name": "Eastern Paper Works",
+  "gstin": "27AABCS1248A1Z5",
+  "buyer_name": "Shreya Menon",
+  "subtotal": 8700.0,
+  "cgst": 783.0,
+  "sgst": 783.0,
+  "grand_total": 10266.0
+}

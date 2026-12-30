@@ -1,0 +1,96 @@
+{
+  "doc_id": "DOC-29",
+  "doc_type": "salary_slip",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC SALARY SLIP\nEmployer Name: Indus Retail Ops\nEmployee Name: Deepak Rao\nEmployee ID: EMP-4029\nPAN: ABCDE1229F\nPay Period: 2026-11\n\nBasic Pay: 59500.00\nHRA: 23800.00\nAllowances: 8500.00\nGross Pay: 91800.00\nPF Deduction: 7140.00\nTDS Deduction: 7344.00\nTotal Deductions: 14484.00\nNet Pay: 77066.00"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "employer_name": {
+      "value": "Indus Retail Ops",
+      "page": 1,
+      "quote": "Employer Name: Indus Retail Ops",
+      "ocr_confidence": 0.96
+    },
+    "employee_name": {
+      "value": "Deepak Rao",
+      "page": 1,
+      "quote": "Employee Name: Deepak Rao",
+      "ocr_confidence": 0.96
+    },
+    "employee_id": {
+      "value": "EMP-4029",
+      "page": 1,
+      "quote": "Employee ID: EMP-4029",
+      "ocr_confidence": 0.96
+    },
+    "pan": {
+      "value": "ABCDE1229F",
+      "page": 1,
+      "quote": "PAN: ABCDE1229F",
+      "ocr_confidence": 0.96
+    },
+    "pay_period": {
+      "value": "2026-11",
+      "page": 1,
+      "quote": "Pay Period: 2026-11",
+      "ocr_confidence": 0.96
+    },
+    "basic_pay": {
+      "value": 59500.0,
+      "page": 1,
+      "quote": "Basic Pay: 59500.00",
+      "ocr_confidence": 0.96
+    },
+    "hra": {
+      "value": 23800.0,
+      "page": 1,
+      "quote": "HRA: 23800.00",
+      "ocr_confidence": 0.96
+    },
+    "allowances": {
+      "value": 8500.0,
+      "page": 1,
+      "quote": "Allowances: 8500.00",
+      "ocr_confidence": 0.96
+    },
+    "gross_pay": {
+      "value": 91800.0,
+      "page": 1,
+      "quote": "Gross Pay: 91800.00",
+      "ocr_confidence": 0.96
+    },
+    "pf_deduction": {
+      "value": 7140.0,
+      "page": 1,
+      "quote": "PF Deduction: 7140.00",
+      "ocr_confidence": 0.96
+    },
+    "tds_deduction": {
+      "value": 7344.0,
+      "page": 1,
+      "quote": "TDS Deduction: 7344.00",
+      "ocr_confidence": 0.96
+    },
+    "total_deductions": {
+      "value": 14484.0,
+      "page": 1,
+      "quote": "Total Deductions: 14484.00",
+      "ocr_confidence": 0.96
+    },
+    "net_pay": {
+      "value": 77066.0,
+      "page": 1,
+      "quote": "Net Pay: 77066.00",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

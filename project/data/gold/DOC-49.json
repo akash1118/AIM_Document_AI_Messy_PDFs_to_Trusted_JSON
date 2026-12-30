@@ -1,0 +1,12 @@
+{
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "application_id": "APP-2026-549",
+  "applicant_name": "Amitabh Bose",
+  "dob": "1999-05-23",
+  "pan": "PQRSX2249K",
+  "account_type": "current",
+  "ifsc": "SYNB002049",
+  "kyc_verified": false,
+  "consent_signed": true
+}

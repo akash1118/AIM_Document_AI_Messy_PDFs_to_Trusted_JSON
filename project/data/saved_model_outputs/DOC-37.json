@@ -1,0 +1,60 @@
+{
+  "doc_id": "DOC-37",
+  "doc_type": "insurance_claim",
+  "document_language": "hi+en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "बीमा दावा प्रपत्र / Insurance Claim Form\nClaim ID: CLM-2026-337\nPolicy Number: POL-IND-77037\nClaimant Name: Rohan Kulkarni\nClaim Type: motor_damage\nIncident Date: 2026-11-22\nClaimed Amount: 30900.00\nApproved Amount: 26265.00\nHospital Note: Synthetic diagnostic summary for training use only.\nदावा राशि / Claimed Amount: ३०९००.००"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "claim_id": {
+      "value": "CLM-2026-337",
+      "page": 1,
+      "quote": "Claim ID: CLM-2026-337",
+      "ocr_confidence": 0.87
+    },
+    "policy_number": {
+      "value": "POL-IND-77037",
+      "page": 1,
+      "quote": "Policy Number: POL-IND-77037",
+      "ocr_confidence": 0.87
+    },
+    "claimant_name": {
+      "value": "Rohan Kulkarni",
+      "page": 1,
+      "quote": "Claimant Name: Rohan Kulkarni",
+      "ocr_confidence": 0.87
+    },
+    "claim_type": {
+      "value": "motor_damage",
+      "page": 1,
+      "quote": "Claim Type: motor_damage",
+      "ocr_confidence": 0.87
+    },
+    "incident_date": {
+      "value": "2026-11-22",
+      "page": 1,
+      "quote": "Incident Date: 2026-11-22",
+      "ocr_confidence": 0.87
+    },
+    "claimed_amount": {
+      "value": 30900.0,
+      "page": 1,
+      "quote": "Claimed Amount: 30900.00",
+      "ocr_confidence": 0.87
+    },
+    "approved_amount": {
+      "value": 26265.0,
+      "page": 1,
+      "quote": "Approved Amount: 26265.00",
+      "ocr_confidence": 0.87
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

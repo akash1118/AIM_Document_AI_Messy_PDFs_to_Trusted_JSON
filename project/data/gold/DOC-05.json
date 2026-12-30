@@ -1,0 +1,14 @@
+{
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "account_holder": "Ananya Iyer",
+  "account_number": "50100123821",
+  "ifsc": "SYNB001005",
+  "statement_start": "2026-11-01",
+  "statement_end": "2026-11-30",
+  "opening_balance": 23252.5,
+  "total_credits": 32896.04,
+  "total_debits": 27119.66,
+  "closing_balance": 29028.88,
+  "transaction_count": 12
+}

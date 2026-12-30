@@ -1,0 +1,14 @@
+{
+  "doc_type": "bank_statement",
+  "document_language": "en",
+  "account_holder": "Priya Banerjee",
+  "account_number": "50100123675",
+  "ifsc": "SYNB001003",
+  "statement_start": "2026-11-01",
+  "statement_end": "2026-11-30",
+  "opening_balance": 18951.5,
+  "total_credits": 30829.35,
+  "total_debits": 16512.35,
+  "closing_balance": 33268.5,
+  "transaction_count": 12
+}

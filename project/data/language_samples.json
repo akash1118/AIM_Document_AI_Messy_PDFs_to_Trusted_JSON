@@ -1,0 +1,56 @@
+[
+  {
+    "id": "EN-01",
+    "language": "en",
+    "reference": "Account Holder: Aarav Sharma Closing Balance: 42510.50",
+    "hypothesis": "Account Holder: Aarav Sharma Closing Balance: 42510.50"
+  },
+  {
+    "id": "EN-02",
+    "language": "en",
+    "reference": "GSTIN: 27AABCS1245A1Z5 Grand Total: 6372.00",
+    "hypothesis": "GSTIN: 27AABCS1245A1Z5 Grand Total: 6372.00"
+  },
+  {
+    "id": "EN-03",
+    "language": "en",
+    "reference": "Net Pay: 54120.00 IFSC: SYNB001022",
+    "hypothesis": "Net Pay: 54120.00 IFSC: SYNB001O22"
+  },
+  {
+    "id": "HI-01",
+    "language": "hi",
+    "reference": "खाताधारक: आरव शर्मा कुल राशि: 6372.00",
+    "hypothesis": "खाताधारक: आरव शमा कुल राशि: 6372.00"
+  },
+  {
+    "id": "HI-02",
+    "language": "hi",
+    "reference": "वेतन पर्ची शुद्ध वेतन: 54120.00",
+    "hypothesis": "वेतन पची शुद्ध वेतन: 54120.00"
+  },
+  {
+    "id": "HI-03",
+    "language": "hi",
+    "reference": "बीमा दावा प्रपत्र दावा राशि: 24700.00",
+    "hypothesis": "बीमा दावा प्रपत्र दावा राश: 24700.00"
+  },
+  {
+    "id": "BN-01",
+    "language": "bn",
+    "reference": "ব্যাংক বিবরণী অ্যাকাউন্টধারী: প্রিয়া ব্যানার্জী",
+    "hypothesis": "ব্যাংক বিবরনী অ্যাকাউনটধারী: প্রিয়া ব্যানাজি"
+  },
+  {
+    "id": "BN-02",
+    "language": "bn",
+    "reference": "জিএসটি কর চালান মোট টাকা: 6372.00",
+    "hypothesis": "জিএসটি কর চালান মত টাকা: 6372.00"
+  },
+  {
+    "id": "BN-03",
+    "language": "bn",
+    "reference": "বেতন স্লিপ নিট বেতন: 54120.00",
+    "hypothesis": "বেতন স্লপ নিট বেতন: 5412O.00"
+  }
+]

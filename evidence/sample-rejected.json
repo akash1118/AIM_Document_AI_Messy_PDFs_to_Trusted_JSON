@@ -1,0 +1,19 @@
+{
+  "doc_id": "DOC-46",
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "outcome": "rejected",
+  "rejection_reason": "unreadable_corrupt_scan_requires_rescan",
+  "engine_summary": [
+    "vlm_or_hosted"
+  ],
+  "page_count": 1,
+  "engine_cost_usd": 0.012,
+  "review_seconds": 45.0,
+  "citation_coverage": 0.0,
+  "document_confidence": 0.0,
+  "validation_issues": [
+    "unreadable_corrupt_scan_requires_rescan"
+  ],
+  "fields": {}
+}

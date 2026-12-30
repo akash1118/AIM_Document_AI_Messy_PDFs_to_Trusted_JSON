@@ -1,0 +1,11 @@
+{
+  "doc_type": "insurance_claim",
+  "document_language": "en",
+  "claim_id": "CLM-2026-333",
+  "policy_number": "POL-IND-77033",
+  "claimant_name": "Rajesh Khanna",
+  "claim_type": "hospitalization",
+  "incident_date": "2026-11-18",
+  "claimed_amount": 37100.0,
+  "approved_amount": 31535.0
+}

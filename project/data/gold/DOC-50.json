@@ -1,0 +1,12 @@
+{
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "application_id": "APP-2026-550",
+  "applicant_name": "Shreya Menon",
+  "dob": "1990-06-24",
+  "pan": "PQRSX2250K",
+  "account_type": "salary",
+  "ifsc": "SYNB002050",
+  "kyc_verified": true,
+  "consent_signed": true
+}

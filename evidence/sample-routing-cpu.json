@@ -1,0 +1,39 @@
+﻿{
+  "doc_id": "DOC-03",
+  "availability": {
+    "pymupdf": true,
+    "pdfplumber": false,
+    "docling": false,
+    "rapidocr": false,
+    "pytesseract": false,
+    "tesseract_binary": false,
+    "rapidfuzz": false
+  },
+  "total_cost_usd": 0.0024,
+  "pages": [
+    {
+      "page": 1,
+      "engine": "tesseract_ocr",
+      "reason": "image_only_scan_cpu_ocr_fallback",
+      "script": "en",
+      "chars": 668,
+      "cost_usd": 0.0012,
+      "used_saved_output": true,
+      "warnings": [
+        "tesseract_ocr_unavailable_used_saved_output"
+      ]
+    },
+    {
+      "page": 2,
+      "engine": "tesseract_ocr",
+      "reason": "image_only_scan_cpu_ocr_fallback",
+      "script": "en",
+      "chars": 622,
+      "cost_usd": 0.0012,
+      "used_saved_output": true,
+      "warnings": [
+        "tesseract_ocr_unavailable_used_saved_output"
+      ]
+    }
+  ]
+}

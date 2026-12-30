@@ -1,0 +1,13 @@
+{
+  "doc_type": "gst_invoice",
+  "document_language": "hi+en",
+  "invoice_number": "INV-2026-1017",
+  "invoice_date": "2026-11-12",
+  "vendor_name": "Kaveri Tech Systems",
+  "gstin": "27AABCS1251A1Z5",
+  "buyer_name": "Aarav Sharma",
+  "subtotal": 9050.0,
+  "cgst": 814.5,
+  "sgst": 814.5,
+  "grand_total": 10679.0
+}

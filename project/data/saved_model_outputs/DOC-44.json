@@ -1,0 +1,66 @@
+{
+  "doc_id": "DOC-44",
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC ACCOUNT OPENING FORM\nApplication ID: APP-2026-544\nApplicant Name: Ritika Sen\nDate of Birth: 1994-09-18\nPAN: PQRSX2244K\nAccount Type: salary\nBranch IFSC: SYNB002044\nKYC Verified: YES\nConsent Signed: YES"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "application_id": {
+      "value": "APP-2026-544",
+      "page": 1,
+      "quote": "Application ID: APP-2026-544",
+      "ocr_confidence": 0.84
+    },
+    "applicant_name": {
+      "value": "Ritika Sen",
+      "page": 1,
+      "quote": "Applicant Name: Ritika Sen",
+      "ocr_confidence": 0.84
+    },
+    "dob": {
+      "value": "1994-09-18",
+      "page": 1,
+      "quote": "Date of Birth: 1994-09-18",
+      "ocr_confidence": 0.84
+    },
+    "pan": {
+      "value": "PQRSX2244K",
+      "page": 1,
+      "quote": "PAN: PQRSX2244K",
+      "ocr_confidence": 0.84
+    },
+    "account_type": {
+      "value": "salary",
+      "page": 1,
+      "quote": "Account Type: salary",
+      "ocr_confidence": 0.84
+    },
+    "ifsc": {
+      "value": "SYNB002044",
+      "page": 1,
+      "quote": "Branch IFSC: SYNB002044",
+      "ocr_confidence": 0.84
+    },
+    "kyc_verified": {
+      "value": true,
+      "page": 1,
+      "quote": "KYC Verified: YES",
+      "ocr_confidence": 0.84
+    },
+    "consent_signed": {
+      "value": true,
+      "page": 1,
+      "quote": "Consent Signed: YES",
+      "ocr_confidence": 0.84
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

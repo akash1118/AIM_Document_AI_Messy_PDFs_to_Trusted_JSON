@@ -1,0 +1,83 @@
+{
+  "doc_id": "DOC-11",
+  "doc_type": "gst_invoice",
+  "document_language": "en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC GST TAX INVOICE\nInvoice Number: INV-2026-1011\nInvoice Date: 2026-11-21\nVendor Name: Apex Office Mart\nGSTIN: 27AABCS1245A1Z5\nBuyer Name: Nitin Gupta\n\nITEM                 QTY   RATE       AMOUNT\nCloud Hosting Units    2     2600.00     5200.00\nSupport Retainer       1     3400.00     3400.00\n\nSubtotal: 8600.00\nCGST: 774.00\nSGST: 774.00\nGrand Total: 10148.00"
+    }
+  ],
+  "transactions": [
+    {
+      "item": "Cloud Hosting Units",
+      "qty": 2,
+      "rate": 2600.0
+    },
+    {
+      "item": "Support Retainer",
+      "qty": 1,
+      "rate": 3400.0
+    }
+  ],
+  "fields": {
+    "invoice_number": {
+      "value": "INV-2026-1011",
+      "page": 1,
+      "quote": "Invoice Number: INV-2026-1011",
+      "ocr_confidence": 0.96
+    },
+    "invoice_date": {
+      "value": "2026-11-21",
+      "page": 1,
+      "quote": "Invoice Date: 2026-11-21",
+      "ocr_confidence": 0.96
+    },
+    "vendor_name": {
+      "value": "Apex Office Mart",
+      "page": 1,
+      "quote": "Vendor Name: Apex Office Mart",
+      "ocr_confidence": 0.96
+    },
+    "gstin": {
+      "value": "27AABCS1245A1Z5",
+      "page": 1,
+      "quote": "GSTIN: 27AABCS1245A1Z5",
+      "ocr_confidence": 0.96
+    },
+    "buyer_name": {
+      "value": "Nitin Gupta",
+      "page": 1,
+      "quote": "Buyer Name: Nitin Gupta",
+      "ocr_confidence": 0.96
+    },
+    "subtotal": {
+      "value": 8600.0,
+      "page": 1,
+      "quote": "Subtotal: 8600.00",
+      "ocr_confidence": 0.96
+    },
+    "cgst": {
+      "value": 774.0,
+      "page": 1,
+      "quote": "CGST: 774.00",
+      "ocr_confidence": 0.96
+    },
+    "sgst": {
+      "value": 774.0,
+      "page": 1,
+      "quote": "SGST: 774.00",
+      "ocr_confidence": 0.96
+    },
+    "grand_total": {
+      "value": 10148.0,
+      "page": 1,
+      "quote": "Grand Total: 10148.00",
+      "ocr_confidence": 0.96
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}

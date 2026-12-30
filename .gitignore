@@ -1,0 +1,12 @@
+# Secrets: never commit API keys or client PDFs
+.env
+**/.env
+
+# Local and generated files
+~$*
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+runs/
+/learner-docai/

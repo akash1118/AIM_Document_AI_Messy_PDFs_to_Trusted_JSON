@@ -1,0 +1,12 @@
+{
+  "doc_type": "account_opening",
+  "document_language": "bn+en",
+  "application_id": "APP-2026-548",
+  "applicant_name": "Pooja Reddy",
+  "dob": "1998-04-22",
+  "pan": "PQRSX2248K",
+  "account_type": "savings",
+  "ifsc": "SYNB002048",
+  "kyc_verified": true,
+  "consent_signed": true
+}

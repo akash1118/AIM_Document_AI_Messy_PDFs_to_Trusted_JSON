@@ -1,0 +1,12 @@
+{
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "application_id": "APP-2026-542",
+  "applicant_name": "Neha Joshi",
+  "dob": "1992-07-16",
+  "pan": "PQRSX2242K",
+  "account_type": "savings",
+  "ifsc": "SYNB002042",
+  "kyc_verified": true,
+  "consent_signed": true
+}

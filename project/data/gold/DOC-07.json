@@ -1,0 +1,14 @@
+{
+  "doc_type": "bank_statement",
+  "document_language": "hi+en",
+  "account_holder": "Kavita Chatterjee",
+  "account_number": "50100123967",
+  "ifsc": "SYNB001007",
+  "statement_start": "2026-11-01",
+  "statement_end": "2026-11-30",
+  "opening_balance": 27553.5,
+  "total_credits": 42855.32,
+  "total_debits": 25487.14,
+  "closing_balance": 44921.68,
+  "transaction_count": 12
+}

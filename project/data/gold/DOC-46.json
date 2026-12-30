@@ -1,0 +1,12 @@
+{
+  "doc_type": "account_opening",
+  "document_language": "en",
+  "application_id": "APP-2026-546",
+  "applicant_name": "Sunita Das",
+  "dob": "1996-02-20",
+  "pan": "PQRSX2246K",
+  "account_type": "current",
+  "ifsc": "SYNB002046",
+  "kyc_verified": true,
+  "consent_signed": true
+}

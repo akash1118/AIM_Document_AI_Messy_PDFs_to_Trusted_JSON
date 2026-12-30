@@ -1,0 +1,66 @@
+{
+  "doc_id": "DOC-47",
+  "doc_type": "account_opening",
+  "document_language": "hi+en",
+  "engine": "vlm_or_hosted_saved",
+  "model_snapshot": "saved-vlm-replay-v1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "खाता खोलने का प्रपत्र / Account Opening Form\nApplication ID: APP-2026-547\nApplicant Name: Nitin Gupta\nDate of Birth: 1997-03-21\nPAN: PQRSX2247K\nAccount Type: salary\nBranch IFSC: SYNB002047\nKYC Verified: YES\nConsent Signed: YES\nआवेदक / Applicant: Nitin Gupta"
+    }
+  ],
+  "transactions": [],
+  "fields": {
+    "application_id": {
+      "value": "APP-2026-547",
+      "page": 1,
+      "quote": "Application ID: APP-2026-547",
+      "ocr_confidence": 0.87
+    },
+    "applicant_name": {
+      "value": "Nitin Gupta",
+      "page": 1,
+      "quote": "Applicant Name: Nitin Gupta",
+      "ocr_confidence": 0.87
+    },
+    "dob": {
+      "value": "1997-03-21",
+      "page": 1,
+      "quote": "Date of Birth: 1997-03-21",
+      "ocr_confidence": 0.87
+    },
+    "pan": {
+      "value": "PQRSX2247K",
+      "page": 1,
+      "quote": "PAN: PQRSX2247K",
+      "ocr_confidence": 0.87
+    },
+    "account_type": {
+      "value": "salary",
+      "page": 1,
+      "quote": "Account Type: salary",
+      "ocr_confidence": 0.87
+    },
+    "ifsc": {
+      "value": "SYNB002047",
+      "page": 1,
+      "quote": "Branch IFSC: SYNB002047",
+      "ocr_confidence": 0.87
+    },
+    "kyc_verified": {
+      "value": true,
+      "page": 1,
+      "quote": "KYC Verified: YES",
+      "ocr_confidence": 0.87
+    },
+    "consent_signed": {
+      "value": true,
+      "page": 1,
+      "quote": "Consent Signed: YES",
+      "ocr_confidence": 0.87
+    }
+  },
+  "estimated_api_cost_usd": 0.012,
+  "reject_hint": null
+}
